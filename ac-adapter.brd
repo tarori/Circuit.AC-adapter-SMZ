@@ -175,13 +175,13 @@
 </layers>
 <board>
 <plain>
-<wire x1="-18.415" y1="57.15" x2="-18.415" y2="2.54" width="0.2032" layer="20"/>
-<wire x1="-15.875" y1="0" x2="97.155" y2="0" width="0.2032" layer="20"/>
-<text x="24.13" y="1.5875" size="2.032" layer="21" font="vector" ratio="12">SMZ Power Supply v3.1</text>
-<dimension x1="-18.415" y1="59.69" x2="-18.415" y2="0" x3="-20.954996875" y3="29.845" textsize="1.778" textratio="15" layer="47"/>
-<dimension x1="99.0475" y1="59.69" x2="-18.415" y2="59.69" x3="40.31625" y3="62.22999375" textsize="1.778" textratio="15" layer="47"/>
+<wire x1="0" y1="57.15" x2="0" y2="2.54" width="0.2032" layer="20"/>
+<wire x1="2.54" y1="0" x2="97.155" y2="0" width="0.2032" layer="20"/>
+<text x="26.67" y="1.5875" size="2.032" layer="21" font="vector" ratio="12">SMZ Power Supply v2.5</text>
+<dimension x1="0" y1="59.69" x2="0" y2="0" x3="-2.539996875" y3="29.845" textsize="1.778" textratio="15" layer="47"/>
+<dimension x1="99.0475" y1="59.69" x2="0" y2="59.69" x3="49.52375" y3="62.22999375" textsize="1.778" textratio="15" layer="47"/>
 <wire x1="99.06" y1="2.54" x2="99.06" y2="57.15" width="0.2032" layer="20"/>
-<wire x1="96.52" y1="59.69" x2="-15.875" y2="59.69" width="0.2032" layer="20"/>
+<wire x1="96.52" y1="59.69" x2="2.54" y2="59.69" width="0.2032" layer="20"/>
 <wire x1="59.69" y1="60.96" x2="59.69" y2="25.4" width="0.6096" layer="22"/>
 <wire x1="59.69" y1="25.4" x2="64.135" y2="20.955" width="0.6096" layer="22"/>
 <wire x1="64.135" y1="14.605" x2="62.865" y2="13.335" width="0.6096" layer="22"/>
@@ -189,11 +189,11 @@
 <wire x1="57.785" y1="13.335" x2="55.88" y2="11.43" width="0.6096" layer="22"/>
 <wire x1="55.88" y1="11.43" x2="55.88" y2="10.16" width="0.6096" layer="22"/>
 <wire x1="55.88" y1="10.16" x2="55.88" y2="-1.27" width="0.6096" layer="22"/>
-<wire x1="-15.875" y1="0" x2="-18.415" y2="2.54" width="0.2032" layer="20" curve="-90"/>
-<wire x1="-18.415" y1="57.15" x2="-15.875" y2="59.69" width="0.2032" layer="20" curve="-90"/>
+<wire x1="2.54" y1="0" x2="0" y2="2.54" width="0.2032" layer="20" curve="-90"/>
+<wire x1="0" y1="57.15" x2="2.54" y2="59.69" width="0.2032" layer="20" curve="-90"/>
 <wire x1="96.52" y1="59.69" x2="99.06" y2="57.15" width="0.2032" layer="20" curve="-90"/>
 <wire x1="99.06" y1="2.54" x2="97.155" y2="0" width="0.2032" layer="20" curve="-90"/>
-<wire x1="-4.445" y1="1.27" x2="-4.445" y2="5.08" width="0.6096" layer="22"/>
+<wire x1="13.335" y1="1.27" x2="13.335" y2="5.08" width="0.6096" layer="22"/>
 <wire x1="64.135" y1="20.955" x2="64.135" y2="18.415" width="0.6096" layer="22"/>
 </plain>
 <libraries>
@@ -551,31 +551,11 @@ grid 5 mm, outline 3 x 7.5 mm</description>
 <wire x1="2.06375" y1="-0.9525" x2="2.06375" y2="0.9525" width="0.0508" layer="39"/>
 <wire x1="2.06375" y1="0.9525" x2="-2.06375" y2="0.9525" width="0.0508" layer="39"/>
 </package>
-<package name="E3,5-8">
+<package name="E2.5-8">
 <description>&lt;b&gt;ELECTROLYTIC CAPACITOR&lt;/b&gt;&lt;p&gt;
 grid 2.54 mm, diameter 8 mm</description>
-<wire x1="-3.683" y1="0" x2="-2.921" y2="0" width="0.1524" layer="21"/>
-<wire x1="-3.302" y1="-0.381" x2="-3.302" y2="0.381" width="0.1524" layer="21"/>
-<wire x1="-1.651" y1="0" x2="-0.762" y2="0" width="0.1524" layer="51"/>
-<wire x1="-0.762" y1="0" x2="-0.762" y2="-1.27" width="0.1524" layer="51"/>
-<wire x1="-0.762" y1="-1.27" x2="-0.254" y2="-1.27" width="0.1524" layer="51"/>
-<wire x1="-0.254" y1="-1.27" x2="-0.254" y2="1.27" width="0.1524" layer="51"/>
-<wire x1="-0.254" y1="1.27" x2="-0.762" y2="1.27" width="0.1524" layer="51"/>
-<wire x1="-0.762" y1="1.27" x2="-0.762" y2="0" width="0.1524" layer="51"/>
-<wire x1="0.635" y1="0" x2="1.651" y2="0" width="0.1524" layer="51"/>
-<circle x="0" y="0" radius="4" width="0.1524" layer="21"/>
-<pad name="-" x="1.905" y="0" drill="0.8128" diameter="1.6002"/>
-<pad name="+" x="-1.905" y="0" drill="0.8128" diameter="1.6002"/>
-<text x="3.048" y="2.032" size="0.8128" layer="25" ratio="10">&gt;NAME</text>
-<text x="3.048" y="-3.175" size="0.8128" layer="27" ratio="10">&gt;VALUE</text>
-<rectangle x1="0.254" y1="-1.27" x2="0.762" y2="1.27" layer="51"/>
-<circle x="0" y="0" radius="4" width="0.0508" layer="39"/>
-</package>
-<package name="E2,5-8">
-<description>&lt;b&gt;ELECTROLYTIC CAPACITOR&lt;/b&gt;&lt;p&gt;
-grid 2.54 mm, diameter 8 mm</description>
-<wire x1="-3.048" y1="0" x2="-2.286" y2="0" width="0.1524" layer="21"/>
-<wire x1="-2.667" y1="-0.381" x2="-2.667" y2="0.381" width="0.1524" layer="21"/>
+<wire x1="-3.429" y1="0" x2="-2.667" y2="0" width="0.1524" layer="21"/>
+<wire x1="-3.048" y1="-0.381" x2="-3.048" y2="0.381" width="0.1524" layer="21"/>
 <wire x1="-1.651" y1="0" x2="-0.762" y2="0" width="0.1524" layer="51"/>
 <wire x1="-0.762" y1="0" x2="-0.762" y2="-1.27" width="0.1524" layer="51"/>
 <wire x1="-0.762" y1="-1.27" x2="-0.254" y2="-1.27" width="0.1524" layer="51"/>
@@ -591,41 +571,30 @@ grid 2.54 mm, diameter 8 mm</description>
 <rectangle x1="0.254" y1="-1.27" x2="0.762" y2="1.27" layer="51"/>
 <circle x="0" y="0" radius="4" width="0.0508" layer="39"/>
 </package>
-<package name="D1608">
-<description>Metric Code Size 1608</description>
-<smd name="K" x="-0.9" y="0" dx="1" dy="0.8" layer="1" rot="R90"/>
-<smd name="A" x="0.9" y="0" dx="0.8" dy="1" layer="1"/>
-<text x="-0.8" y="0.9675" size="0.8128" layer="25">&gt;NAME</text>
-<text x="-0.8" y="-1.65" size="0.8128" layer="27">&gt;VALUE</text>
-<wire x1="-0.2" y1="0" x2="0.4" y2="0" width="0.127" layer="21"/>
-<wire x1="-0.2" y1="0" x2="0.2" y2="-0.4" width="0.127" layer="21"/>
-<wire x1="0.2" y1="-0.4" x2="0.2" y2="0.4" width="0.127" layer="21"/>
-<wire x1="0.2" y1="0.4" x2="-0.2" y2="0" width="0.127" layer="21"/>
-<wire x1="-0.2" y1="0.4" x2="-0.2" y2="0" width="0.127" layer="21"/>
-<wire x1="-0.2" y1="0" x2="-0.2" y2="-0.4" width="0.127" layer="21"/>
-<wire x1="-0.4" y1="0" x2="-0.2" y2="0" width="0.127" layer="21"/>
-<wire x1="-1.6" y1="0.8" x2="-1.6" y2="-0.8" width="0.127" layer="21"/>
-<wire x1="-1.6" y1="-0.8" x2="1.6" y2="-0.8" width="0.127" layer="21"/>
-<wire x1="1.6" y1="-0.8" x2="1.6" y2="0.8" width="0.127" layer="21"/>
-<wire x1="1.6" y1="0.8" x2="-1.6" y2="0.8" width="0.127" layer="21"/>
-<wire x1="-1.5" y1="0.7" x2="-1.5" y2="-0.7" width="0.0508" layer="39"/>
-<wire x1="-1.5" y1="-0.7" x2="1.5" y2="-0.7" width="0.0508" layer="39"/>
-<wire x1="1.5" y1="-0.7" x2="1.5" y2="0.7" width="0.0508" layer="39"/>
-<wire x1="1.5" y1="0.7" x2="-1.5" y2="0.7" width="0.0508" layer="39"/>
+<package name="LED2.5">
+<description>&lt;b&gt;ELECTROLYTIC CAPACITOR&lt;/b&gt;&lt;p&gt;
+grid 2.54 mm, diameter 8 mm</description>
+<pad name="K" x="1.27" y="0" drill="0.8128"/>
+<pad name="A" x="-1.27" y="0" drill="0.8128"/>
+<text x="1.778" y="2.032" size="0.8128" layer="25" ratio="10">&gt;NAME</text>
+<text x="1.778" y="-1.905" size="0.8128" layer="27" ratio="10">&gt;VALUE</text>
+<circle x="0" y="0" radius="2" width="0.127" layer="21"/>
+<wire x1="-0.9525" y1="1.27" x2="-0.3175" y2="1.27" width="0.127" layer="21"/>
+<wire x1="-0.635" y1="1.5875" x2="-0.635" y2="0.9525" width="0.127" layer="21"/>
 </package>
 <package name="BETD34LLC">
-<pad name="10" x="14" y="2.75" drill="1.6"/>
-<pad name="11" x="14" y="8.25" drill="1.6"/>
-<pad name="12" x="14" y="13.75" drill="1.6"/>
-<pad name="9" x="14" y="-2.75" drill="1.6"/>
-<pad name="8" x="14" y="-8.25" drill="1.6"/>
-<pad name="7" x="14" y="-13.75" drill="1.6"/>
-<pad name="3" x="-14" y="2.75" drill="1.6"/>
-<pad name="2" x="-14" y="8.25" drill="1.6"/>
-<pad name="1" x="-14" y="13.75" drill="1.6"/>
-<pad name="4" x="-14" y="-2.75" drill="1.6"/>
-<pad name="5" x="-14" y="-8.25" drill="1.6"/>
-<pad name="6" x="-14" y="-13.75" drill="1.6"/>
+<pad name="10" x="14" y="2.75" drill="1.4" diameter="2.4"/>
+<pad name="11" x="14" y="8.25" drill="1.4" diameter="2.4"/>
+<pad name="12" x="14" y="13.75" drill="1.4" diameter="2.4"/>
+<pad name="9" x="14" y="-2.75" drill="1.4" diameter="2.4"/>
+<pad name="8" x="14" y="-8.25" drill="1.4" diameter="2.4"/>
+<pad name="7" x="14" y="-13.75" drill="1.4" diameter="2.4"/>
+<pad name="3" x="-14" y="2.75" drill="1.4" diameter="2.4"/>
+<pad name="2" x="-14" y="8.25" drill="1.4" diameter="2.4"/>
+<pad name="1" x="-14" y="13.75" drill="1.4" diameter="2.4"/>
+<pad name="4" x="-14" y="-2.75" drill="1.4" diameter="2.4"/>
+<pad name="5" x="-14" y="-8.25" drill="1.4" diameter="2.4"/>
+<pad name="6" x="-14" y="-13.75" drill="1.4" diameter="2.4"/>
 <wire x1="-17.5" y1="17.5" x2="-17.5" y2="-17.5" width="0.2032" layer="21"/>
 <wire x1="-17.5" y1="-17.5" x2="17.5" y2="-17.5" width="0.2032" layer="21"/>
 <wire x1="17.5" y1="-17.5" x2="17.5" y2="17.5" width="0.2032" layer="21"/>
@@ -817,25 +786,24 @@ grid 5 mm, outline 3 x 7.5 mm</description>
 <text x="4.191" y="-2.921" size="1.27" layer="27" ratio="10" rot="R90">&gt;VALUE</text>
 <text x="-2.921" y="-2.667" size="1.27" layer="25" ratio="10" rot="R90">&gt;NAME</text>
 </package>
-<package name="TO-92">
-<pad name="1" x="-2.54" y="0" drill="0.8128" diameter="1.6" rot="R90"/>
-<pad name="3" x="2.54" y="0" drill="0.8128" diameter="1.6" rot="R90"/>
-<pad name="2" x="0" y="0" drill="0.8128" diameter="1.6" rot="R90"/>
-<text x="-2.54" y="3.048" size="1.27" layer="25" ratio="10">&gt;NAME</text>
-<text x="-2.54" y="-3.302" size="1.27" layer="27" ratio="10">&gt;VALUE</text>
-<wire x1="-2.095" y1="-1.651" x2="2.095" y2="-1.651" width="0.1524" layer="21"/>
-<wire x1="-2.413" y1="1.1359" x2="2.413" y2="1.1359" width="0.1524" layer="21" curve="-129.583" cap="flat"/>
-<wire x1="1.136" y1="-0.127" x2="-1.136" y2="-0.127" width="0.1524" layer="51"/>
-<wire x1="-2.413" y1="1.1359" x2="-2.664" y2="-0.127" width="0.1524" layer="51" curve="27.9375" cap="flat"/>
-<wire x1="-2.664" y1="-0.127" x2="-2.413" y2="-1.1359" width="0.1524" layer="51" curve="22.4787" cap="flat"/>
-<wire x1="-1.404" y1="-0.127" x2="-2.664" y2="-0.127" width="0.1524" layer="51"/>
-<wire x1="-2.4135" y1="-1.1359" x2="-2.095" y2="-1.651" width="0.1524" layer="21" curve="13.0385" cap="flat"/>
-<wire x1="-1.136" y1="-0.127" x2="-1.404" y2="-0.127" width="0.1524" layer="21"/>
-<wire x1="2.413" y1="-1.1359" x2="2.664" y2="-0.127" width="0.1524" layer="51" curve="22.4787" cap="flat"/>
-<wire x1="2.664" y1="-0.127" x2="2.413" y2="1.1359" width="0.1524" layer="51" curve="27.9375" cap="flat"/>
-<wire x1="2.664" y1="-0.127" x2="1.404" y2="-0.127" width="0.1524" layer="51"/>
-<wire x1="1.404" y1="-0.127" x2="1.136" y2="-0.127" width="0.1524" layer="21"/>
-<wire x1="2.095" y1="-1.651" x2="2.4247" y2="-1.1118" width="0.1524" layer="21" curve="13.6095" cap="flat"/>
+<package name="SC59">
+<description>&lt;b&gt;ROHM : SMT3 ; EIAJ : SC-59&lt;/b&gt;</description>
+<wire x1="1.4224" y1="0.8604" x2="1.4224" y2="-0.8604" width="0.127" layer="21"/>
+<wire x1="1.4224" y1="-0.8604" x2="-1.4224" y2="-0.8604" width="0.127" layer="21"/>
+<wire x1="-1.4224" y1="-0.8604" x2="-1.4224" y2="0.8604" width="0.127" layer="21"/>
+<wire x1="-1.4224" y1="0.8604" x2="1.4224" y2="0.8604" width="0.127" layer="21"/>
+<smd name="3" x="0" y="1.2" dx="1" dy="1.4" layer="1"/>
+<smd name="2" x="0.95" y="-1.2" dx="1" dy="1.4" layer="1"/>
+<smd name="1" x="-0.95" y="-1.2" dx="1" dy="1.4" layer="1"/>
+<text x="-1.905" y="2.2225" size="0.8128" layer="25">&gt;NAME</text>
+<text x="-1.905" y="-3.175" size="0.8128" layer="27">&gt;VALUE</text>
+<rectangle x1="-0.2286" y1="0.9112" x2="0.2286" y2="1.4954" layer="51"/>
+<rectangle x1="0.7112" y1="-1.4954" x2="1.1684" y2="-0.9112" layer="51"/>
+<rectangle x1="-1.1684" y1="-1.4954" x2="-0.7112" y2="-0.9112" layer="51"/>
+<wire x1="1.5875" y1="2.2225" x2="-1.5875" y2="2.2225" width="0.0508" layer="39"/>
+<wire x1="-1.5875" y1="2.2225" x2="-1.5875" y2="-2.2225" width="0.0508" layer="39"/>
+<wire x1="-1.5875" y1="-2.2225" x2="1.5875" y2="-2.2225" width="0.0508" layer="39"/>
+<wire x1="1.5875" y1="-2.2225" x2="1.5875" y2="2.2225" width="0.0508" layer="39"/>
 </package>
 <package name="SO16-LACK3-13">
 <description>&lt;b&gt;PLASTIC SMALL-OUTLINES PACKAGE&lt;/b&gt; D (R-PDSO-G16)&lt;p&gt;
@@ -879,21 +847,6 @@ Source: http://focus.ti.com/lit/ds/symlink/ina2126.pdf</description>
 <text x="-12.7" y="-3.81" size="1.016" layer="25">&gt;NAME</text>
 <text x="-5.08" y="-3.81" size="1.016" layer="27">&gt;VALUE</text>
 </package>
-<package name="TO-220">
-<pad name="1" x="-2.54" y="0" drill="1" diameter="1.6" shape="octagon" rot="R90"/>
-<pad name="2" x="0" y="0" drill="1" diameter="1.6" shape="octagon" rot="R90"/>
-<pad name="3" x="2.54" y="0" drill="1" diameter="1.6" shape="octagon" rot="R90"/>
-<text x="-3.175" y="3.4925" size="0.8128" layer="25">&gt;NAME</text>
-<text x="-3.175" y="-3.175" size="0.8128" layer="27">&gt;VALUE</text>
-<wire x1="-3.81" y1="2.54" x2="3.81" y2="2.54" width="0.127" layer="21"/>
-<wire x1="-4.445" y1="3.175" x2="4.445" y2="3.175" width="0.127" layer="21"/>
-<wire x1="4.445" y1="3.175" x2="4.1275" y2="0.9525" width="0.127" layer="21"/>
-<wire x1="-4.445" y1="3.175" x2="-4.1275" y2="0.9525" width="0.127" layer="21"/>
-<wire x1="-4.445" y1="3.175" x2="-4.445" y2="-1.5875" width="0.0508" layer="39"/>
-<wire x1="-4.445" y1="-1.5875" x2="4.445" y2="-1.5875" width="0.0508" layer="39"/>
-<wire x1="4.445" y1="-1.5875" x2="4.445" y2="3.175" width="0.0508" layer="39"/>
-<wire x1="4.445" y1="3.175" x2="-4.445" y2="3.175" width="0.0508" layer="39"/>
-</package>
 </packages>
 </library>
 <library name="my_connector">
@@ -908,20 +861,6 @@ Source: http://focus.ti.com/lit/ds/symlink/ina2126.pdf</description>
 <circle x="0" y="0" radius="2.8" width="0.127" layer="51"/>
 <circle x="0" y="0" radius="3" width="0.127" layer="41"/>
 <circle x="0" y="0" radius="3" width="0.127" layer="42"/>
-</package>
-<package name="HEATSINK1-2">
-<wire x1="5" y1="0" x2="8.25" y2="0" width="0.508" layer="21"/>
-<wire x1="8.25" y1="0" x2="8.25" y2="16" width="0.508" layer="21"/>
-<wire x1="5" y1="0" x2="5" y2="16" width="0.508" layer="21"/>
-<wire x1="5" y1="0" x2="-5" y2="0" width="0.508" layer="21"/>
-<wire x1="-5" y1="0" x2="-5" y2="16" width="0.508" layer="21"/>
-<wire x1="-5" y1="0" x2="-8.25" y2="0" width="0.508" layer="21"/>
-<wire x1="-8.25" y1="0" x2="-8.25" y2="16" width="0.508" layer="21"/>
-<wire x1="-2.5" y1="-0.5" x2="2.5" y2="-0.5" width="0.508" layer="21"/>
-<text x="-2.54" y="2.54" size="1.27" layer="25">&gt;NAME</text>
-<pad name="HT1" x="-5" y="3.5" drill="1.8"/>
-<pad name="HT2" x="5" y="3.5" drill="1.8"/>
-<pad name="HT3" x="0" y="3" drill="1.8"/>
 </package>
 </packages>
 </library>
@@ -1120,24 +1059,20 @@ design rules under a new name.</description>
 </pass>
 </autorouter>
 <elements>
-<element name="C2" library="my_rcl" package="X-CAPACITER" value="0.22uX" x="-7.77875" y="24.13" smashed="yes">
-<attribute name="NAME" x="-15.77975" y="28.8925" size="0.8128" layer="25" ratio="10"/>
-<attribute name="VALUE" x="2.413" y="22.32025" size="0.8128" layer="27" font="vector" ratio="15" rot="R90"/>
+<element name="C2" library="my_rcl" package="X-CAPACITER" value="0.22uX" x="10.63625" y="24.13" smashed="yes">
+<attribute name="NAME" x="2.63525" y="28.8925" size="0.8128" layer="25" ratio="10"/>
+<attribute name="VALUE" x="20.828" y="22.32025" size="0.8128" layer="27" font="vector" ratio="15" rot="R90"/>
 </element>
 <element name="C24" library="my_rcl" package="Y-CAPACITER" value="1000pY" x="64.135" y="16.51" smashed="yes" rot="R180">
 <attribute name="NAME" x="76.8985" y="15.875" size="0.8128" layer="25" ratio="10" rot="R180"/>
 <attribute name="VALUE" x="66.1035" y="14.63675" size="0.8128" layer="27" font="vector" ratio="15" rot="R180"/>
 </element>
-<element name="C5" library="my_rcl" package="E5-10" value="200V47uF" x="19.05" y="41.275" smashed="yes" rot="R270">
-<attribute name="NAME" x="20.32" y="35.8775" size="0.8128" layer="25" ratio="10" rot="R270"/>
-<attribute name="VALUE" x="25.4" y="39.0525" size="0.8128" layer="27" font="vector" ratio="15" rot="R90"/>
-</element>
-<element name="D1" library="my_rcl" package="GBU8A" value="600V2A" x="0" y="39.37" smashed="yes" rot="R270">
-<attribute name="NAME" x="2" y="45.37" size="1.27" layer="25" rot="R270"/>
+<element name="D1" library="my_rcl" package="GBU8A" value="600V2A" x="18.415" y="39.37" smashed="yes" rot="R270">
+<attribute name="NAME" x="20.415" y="45.37" size="1.27" layer="25" rot="R270"/>
 </element>
 <element name="Q2" library="my_ic" package="DIL04" value="TLP621-1" x="55.88" y="8.89" smashed="yes" rot="R90">
 <attribute name="NAME" x="58.547" y="5.969" size="1.27" layer="25" ratio="10" rot="R180"/>
-<attribute name="VALUE" x="58.801" y="12.7635" size="0.8128" layer="27" font="vector" ratio="15" rot="R180"/>
+<attribute name="VALUE" x="52.959" y="11.684" size="0.8128" layer="27" font="vector" ratio="15"/>
 </element>
 <element name="R10" library="my_rcl" package="1608" value="120" x="38.4175" y="33.02" smashed="yes" rot="MR90">
 <attribute name="NAME" x="36.4175" y="31.62" size="0.8128" layer="26" rot="MR90"/>
@@ -1145,35 +1080,35 @@ design rules under a new name.</description>
 </element>
 <element name="R11" library="my_rcl" package="1608" value="120" x="26.67" y="33.02" smashed="yes" rot="MR270">
 <attribute name="NAME" x="25.67" y="34.62" size="0.8128" layer="26" rot="MR270"/>
-<attribute name="VALUE" x="22.80625" y="32.3725" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
+<attribute name="VALUE" x="22.80625" y="32.055" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
-<element name="T2" library="my_rcl" package="SQ1212-DUAL" value="CMF" x="-10.4775" y="41.91" smashed="yes" rot="R90">
-<attribute name="NAME" x="-18.0975" y="36.83" size="1.016" layer="25" rot="R90"/>
-<attribute name="VALUE" x="-8.89" y="52.3875" size="1.016" layer="27" font="vector" ratio="15" rot="R180"/>
+<element name="T2" library="my_rcl" package="SQ1212-DUAL" value="CMF" x="7.9375" y="41.91" smashed="yes" rot="R90">
+<attribute name="NAME" x="0.3175" y="36.83" size="1.016" layer="25" rot="R90"/>
+<attribute name="VALUE" x="9.525" y="52.3875" size="1.016" layer="27" font="vector" ratio="15" rot="R180"/>
 </element>
-<element name="TP1" library="my_connector" package="TESTPIN-LARGE" value="AC_N" x="-7.62" y="2.54" smashed="yes">
-<attribute name="VALUE" x="-9.525" y="4.445" size="1.016" layer="25"/>
-<attribute name="VALUE" x="-6.0325" y="5.715" size="1.016" layer="27" font="vector" ratio="15" rot="R180"/>
+<element name="TP1" library="my_connector" package="TESTPIN-LARGE" value="AC_N" x="10.16" y="2.54" smashed="yes">
+<attribute name="VALUE" x="8.255" y="4.445" size="1.016" layer="25"/>
+<attribute name="VALUE" x="11.7475" y="5.715" size="1.016" layer="27" font="vector" ratio="15" rot="R180"/>
 </element>
-<element name="TP2" library="my_connector" package="TESTPIN-LARGE" value="AC_P" x="-1.27" y="2.54" smashed="yes">
-<attribute name="VALUE" x="-3.175" y="4.445" size="1.016" layer="25"/>
-<attribute name="VALUE" x="0" y="5.715" size="1.016" layer="27" font="vector" ratio="15" rot="R180"/>
+<element name="TP2" library="my_connector" package="TESTPIN-LARGE" value="AC_P" x="16.51" y="2.54" smashed="yes">
+<attribute name="VALUE" x="14.605" y="4.445" size="1.016" layer="25"/>
+<attribute name="VALUE" x="17.78" y="5.715" size="1.016" layer="27" font="vector" ratio="15" rot="R180"/>
 </element>
 <element name="C29" library="my_rcl" package="E5-13" value="1000u" x="90.805" y="32.385" smashed="yes" rot="R90">
 <attribute name="NAME" x="87.6427" y="37.1729" size="0.8128" layer="25" ratio="10" rot="R90"/>
-<attribute name="VALUE" x="93.218" y="34.25825" size="0.8128" layer="27" font="vector" ratio="15" rot="R270"/>
+<attribute name="VALUE" x="97.12325" y="37.81425" size="0.8128" layer="27" font="vector" ratio="15" rot="R90"/>
 </element>
 <element name="C30" library="my_rcl" package="E5-13" value="1000u" x="90.805" y="46.99" smashed="yes" rot="R90">
 <attribute name="NAME" x="87.6427" y="51.7779" size="0.8128" layer="25" ratio="10" rot="R90"/>
-<attribute name="VALUE" x="93.37675" y="48.86325" size="0.8128" layer="27" font="vector" ratio="15" rot="R270"/>
+<attribute name="VALUE" x="97.12325" y="37.81425" size="0.8128" layer="27" font="vector" ratio="15" rot="R90"/>
 </element>
 <element name="C26" library="my_rcl" package="1608C" value="470p" x="85.4075" y="35.2425" smashed="yes" rot="MR270">
 <attribute name="NAME" x="84.4075" y="36.8425" size="0.8128" layer="26" rot="MR270"/>
-<attribute name="VALUE" x="86.84875" y="32.33125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
+<attribute name="VALUE" x="86.84875" y="32.64875" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
 </element>
 <element name="C25" library="my_rcl" package="1608C" value="470p" x="85.4075" y="40.9575" smashed="yes" rot="MR90">
 <attribute name="NAME" x="86.4075" y="39.3575" size="0.8128" layer="26" rot="MR90"/>
-<attribute name="VALUE" x="86.84875" y="43.285" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
+<attribute name="VALUE" x="86.84875" y="42.9675" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
 </element>
 <element name="R19" library="my_rcl" package="2012" value="10" x="83.185" y="40.9575" smashed="yes" rot="MR270">
 <attribute name="NAME" x="85.185" y="42.3575" size="0.8128" layer="26" rot="MR270"/>
@@ -1191,11 +1126,11 @@ design rules under a new name.</description>
 </element>
 <element name="C36" library="my_rcl" package="E5-10" value="470u" x="80.645" y="11.43" smashed="yes">
 <attribute name="NAME" x="85.4329" y="14.5923" size="0.8128" layer="25" ratio="10"/>
-<attribute name="VALUE" x="81.88325" y="9.49325" size="0.8128" layer="27" font="vector" ratio="15" rot="R180"/>
+<attribute name="VALUE" x="85.12175" y="7.33425" size="0.8128" layer="27" font="vector" ratio="15"/>
 </element>
 <element name="C37" library="my_rcl" package="E5-10" value="470u" x="92.075" y="11.43" smashed="yes">
 <attribute name="NAME" x="96.8629" y="14.5923" size="0.8128" layer="25" ratio="10"/>
-<attribute name="VALUE" x="93.31325" y="9.49325" size="0.8128" layer="27" font="vector" ratio="15" rot="R180"/>
+<attribute name="VALUE" x="85.12175" y="7.33425" size="0.8128" layer="27" font="vector" ratio="15"/>
 </element>
 <element name="TP3" library="my_connector" package="TESTPIN-LARGE" value="V+" x="79.375" y="2.54" smashed="yes">
 <attribute name="VALUE" x="77.47" y="4.445" size="1.016" layer="25"/>
@@ -1209,49 +1144,49 @@ design rules under a new name.</description>
 <attribute name="VALUE" x="82.55" y="4.445" size="1.016" layer="25"/>
 <attribute name="VALUE" x="83.185" y="4.445" size="1.016" layer="27" font="vector" ratio="15"/>
 </element>
-<element name="C22" library="my_rcl" package="C125" value="450V 0.047uF" x="34.29" y="46.99" smashed="yes" rot="R180">
+<element name="C22" library="my_rcl" package="C125" value="0.047uF 450V" x="34.29" y="46.99" smashed="yes" rot="R180">
 <attribute name="NAME" x="39.116" y="45.085" size="0.8128" layer="25" ratio="10" rot="R180"/>
-<attribute name="VALUE" x="29.30525" y="50.13325" size="0.8128" layer="27" font="vector" ratio="15"/>
+<attribute name="VALUE" x="30.57525" y="50.13325" size="0.8128" layer="27" font="vector" ratio="15"/>
 </element>
-<element name="IC2" library="my_ic" package="TO-92" value="TL431" x="69.215" y="8.89" smashed="yes" rot="R270">
-<attribute name="NAME" x="72.263" y="11.43" size="1.27" layer="25" ratio="10" rot="R270"/>
-<attribute name="VALUE" x="65.913" y="10.4775" size="0.8128" layer="27" font="vector" ratio="15" rot="R270"/>
+<element name="IC2" library="my_ic" package="SC59" value="TL431" x="67.945" y="6.0325" smashed="yes" rot="MR0">
+<attribute name="NAME" x="70.485" y="9.0805" size="1.27" layer="26" ratio="10" rot="MR0"/>
+<attribute name="VALUE" x="66.32575" y="7.62" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
-<element name="R28" library="my_rcl" package="1608" value="1.6k" x="73.3425" y="10.16" smashed="yes" rot="MR270">
-<attribute name="NAME" x="72.3425" y="11.76" size="0.8128" layer="26" rot="MR270"/>
-<attribute name="VALUE" x="72.97125" y="14.5925" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
+<element name="R28" library="my_rcl" package="1608" value="1.6k" x="73.025" y="10.16" smashed="yes" rot="MR270">
+<attribute name="NAME" x="72.025" y="11.76" size="0.8128" layer="26" rot="MR270"/>
+<attribute name="VALUE" x="72.65375" y="14.5925" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
-<element name="R27" library="my_rcl" package="1608" value="100" x="71.4375" y="6.6675" smashed="yes" rot="MR270">
-<attribute name="NAME" x="70.4375" y="8.2675" size="0.8128" layer="26" rot="MR270"/>
-<attribute name="VALUE" x="71.06625" y="12.0525" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
+<element name="R27" library="my_rcl" package="1608" value="100" x="70.8025" y="6.35" smashed="yes" rot="MR270">
+<attribute name="NAME" x="69.8025" y="7.95" size="0.8128" layer="26" rot="MR270"/>
+<attribute name="VALUE" x="70.43125" y="12.0525" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
-<element name="R26" library="my_rcl" package="1608" value="10k" x="73.3425" y="6.6675" smashed="yes" rot="MR270">
-<attribute name="NAME" x="72.3425" y="8.2675" size="0.8128" layer="26" rot="MR270"/>
-<attribute name="VALUE" x="72.97125" y="12.0525" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
+<element name="R26" library="my_rcl" package="1608" value="10k" x="73.025" y="6.35" smashed="yes" rot="MR270">
+<attribute name="NAME" x="72.025" y="7.95" size="0.8128" layer="26" rot="MR270"/>
+<attribute name="VALUE" x="72.65375" y="12.0525" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
-<element name="R23" library="my_rcl" package="1608" value="1.5k" x="65.24625" y="6.35" smashed="yes" rot="MR90">
-<attribute name="NAME" x="66.24625" y="4.75" size="0.8128" layer="26" rot="MR90"/>
-<attribute name="VALUE" x="68.20875" y="3.32125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
+<element name="R23" library="my_rcl" package="1608" value="1.5k" x="62.23" y="5.715" smashed="yes" rot="MR90">
+<attribute name="NAME" x="63.23" y="4.115" size="0.8128" layer="26" rot="MR90"/>
+<attribute name="VALUE" x="58.95" y="6.83875" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
-<element name="R25" library="my_rcl" package="1608" value="10k" x="67.15125" y="6.35" smashed="yes" rot="MR90">
-<attribute name="NAME" x="68.15125" y="4.75" size="0.8128" layer="26" rot="MR90"/>
-<attribute name="VALUE" x="69.32" y="3.48" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
+<element name="R25" library="my_rcl" package="1608" value="3.3k" x="64.135" y="9.525" smashed="yes" rot="MR90">
+<attribute name="NAME" x="65.135" y="7.925" size="0.8128" layer="26" rot="MR90"/>
+<attribute name="VALUE" x="63.76375" y="11.4175" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
-<element name="C35" library="my_rcl" package="1608C" value="10n" x="66.04" y="9.36625" smashed="yes" rot="MR0">
-<attribute name="NAME" x="67.64" y="10.36625" size="0.8128" layer="26" rot="MR0"/>
-<attribute name="VALUE" x="67.005" y="10.42375" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
+<element name="C35" library="my_rcl" package="2012" value="10n" x="66.3575" y="10.16" smashed="yes" rot="MR270">
+<attribute name="NAME" x="65.3575" y="11.76" size="0.8128" layer="26" rot="MR270"/>
+<attribute name="VALUE" x="66.145" y="12.37" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
-<element name="D4" library="my_rcl" package="RBA-406" value="60V5A" x="80.01" y="38.1" smashed="yes" rot="R90">
+<element name="D4" library="my_rcl" package="RBA-406" value="60V4A" x="80.01" y="38.1" smashed="yes" rot="R90">
 <attribute name="NAME" x="77.7875" y="30.7975" size="1.27" layer="25" rot="R90"/>
 <attribute name="VALUE" x="83.34375" y="52.22875" size="1.016" layer="27" font="vector" ratio="15" rot="R180"/>
 </element>
-<element name="DR1" library="my_connector" package="HOLE_3.2" value="HOLE-3.2" x="-15.24" y="56.515" smashed="yes"/>
-<element name="DR3" library="my_connector" package="HOLE_3.2" value="HOLE-3.2" x="-15.24" y="3.175" smashed="yes"/>
+<element name="DR1" library="my_connector" package="HOLE_3.2" value="HOLE-3.2" x="3.175" y="56.515" smashed="yes"/>
+<element name="DR3" library="my_connector" package="HOLE_3.2" value="HOLE-3.2" x="3.175" y="3.175" smashed="yes"/>
 <element name="DR2" library="my_connector" package="HOLE_3.2" value="HOLE-3.2" x="95.885" y="3.175" smashed="yes"/>
 <element name="DR4" library="my_connector" package="HOLE_3.2" value="HOLE-3.2" x="95.885" y="56.515" smashed="yes"/>
-<element name="F1" library="my_rcl" package="FUSE-TE5" value="250V2A" x="5.08" y="5.715" smashed="yes" rot="R90">
-<attribute name="NAME" x="1.865" y="9.065" size="0.8128" layer="25" font="vector" rot="R90"/>
-<attribute name="VALUE" x="12.7075" y="3.20625" size="1.016" layer="27" font="vector" ratio="15" rot="R180"/>
+<element name="F1" library="my_rcl" package="FUSE-TE5" value="250V2A" x="21.59" y="6.35" smashed="yes" rot="R90">
+<attribute name="NAME" x="18.375" y="9.7" size="0.8128" layer="25" font="vector" rot="R90"/>
+<attribute name="VALUE" x="19.0425" y="0.60375" size="1.016" layer="27" font="vector" ratio="15"/>
 </element>
 <element name="R12" library="my_rcl" package="1608" value="10k" x="40.3225" y="33.02" smashed="yes" rot="MR270">
 <attribute name="NAME" x="39.3225" y="34.62" size="0.8128" layer="26" rot="MR270"/>
@@ -1259,11 +1194,11 @@ design rules under a new name.</description>
 </element>
 <element name="R13" library="my_rcl" package="1608" value="10k" x="24.765" y="33.02" smashed="yes" rot="MR90">
 <attribute name="NAME" x="25.765" y="31.42" size="0.8128" layer="26" rot="MR90"/>
-<attribute name="VALUE" x="21.53625" y="32.3725" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
+<attribute name="VALUE" x="21.53625" y="32.055" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
 <element name="C17" library="my_rcl" package="3216" value="220p 1kV" x="52.07" y="19.685" smashed="yes" rot="MR270">
 <attribute name="NAME" x="50.165" y="23.241" size="0.8128" layer="26" ratio="10" rot="MR270"/>
-<attribute name="VALUE" x="52.41925" y="16.891" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
+<attribute name="VALUE" x="52.41925" y="17.2085" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
 <element name="C23" library="my_rcl" package="1608C" value="1000p" x="48.26" y="24.765" smashed="yes" rot="MR90">
 <attribute name="NAME" x="49.26" y="23.165" size="0.8128" layer="26" rot="MR90"/>
@@ -1277,29 +1212,21 @@ design rules under a new name.</description>
 <attribute name="NAME" x="48.26" y="20.32" size="0.8128" layer="26" rot="MR0"/>
 <attribute name="VALUE" x="44.45" y="18.57375" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
 </element>
-<element name="C31" library="my_rcl" package="1608C" value="DNP" x="62.38875" y="3.65125" smashed="yes" rot="MR180">
-<attribute name="NAME" x="60.78875" y="2.65125" size="0.8128" layer="26" rot="MR180"/>
-<attribute name="VALUE" x="61.265" y="2.59375" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
+<element name="R22" library="my_rcl" package="1608" value="1k" x="61.9125" y="9.525" smashed="yes" rot="MR270">
+<attribute name="NAME" x="60.9125" y="11.125" size="0.8128" layer="26" rot="MR270"/>
+<attribute name="VALUE" x="61.54125" y="11.4175" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
-<element name="R24" library="my_rcl" package="1608" value="DNP" x="63.34125" y="6.35" smashed="yes" rot="MR270">
-<attribute name="NAME" x="62.34125" y="7.95" size="0.8128" layer="26" rot="MR270"/>
-<attribute name="VALUE" x="60.37875" y="6.52125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
-</element>
-<element name="R22" library="my_rcl" package="1608" value="1.5k" x="61.43625" y="6.35" smashed="yes" rot="MR270">
-<attribute name="NAME" x="60.43625" y="7.95" size="0.8128" layer="26" rot="MR270"/>
-<attribute name="VALUE" x="59.42625" y="6.52125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
-</element>
-<element name="C15" library="my_rcl" package="3216" value="1kV 1000p" x="26.67" y="52.07" smashed="yes" rot="MR0">
+<element name="C15" library="my_rcl" package="3216" value="1000p 1kV" x="26.67" y="52.07" smashed="yes" rot="MR0">
 <attribute name="NAME" x="27.94" y="53.34" size="0.8128" layer="26" rot="MR0"/>
 <attribute name="VALUE" x="28.8925" y="49.8475" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
 </element>
-<element name="C11" library="my_rcl" package="1608C" value="0.1u" x="34.6075" y="33.02" smashed="yes" rot="MR90">
+<element name="C11" library="my_rcl" package="1608C" value="0.22u" x="34.6075" y="33.02" smashed="yes" rot="MR90">
 <attribute name="NAME" x="35.6075" y="31.42" size="0.8128" layer="26" rot="MR90"/>
-<attribute name="VALUE" x="34.0775" y="34.9125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
+<attribute name="VALUE" x="34.23625" y="34.9125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
 <element name="D2" library="my_rcl" package="SOD123" value="600V1A" x="31.27375" y="36.03625" smashed="yes" rot="MR180">
 <attribute name="NAME" x="30.00375" y="34.76625" size="0.8128" layer="26" rot="MR180"/>
-<attribute name="VALUE" x="29.5275" y="37.94125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
+<attribute name="VALUE" x="29.21" y="37.94125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
 </element>
 <element name="R9" library="my_rcl" package="1608" value="10" x="32.7025" y="33.02" smashed="yes" rot="MR90">
 <attribute name="NAME" x="33.7025" y="31.42" size="0.8128" layer="26" rot="MR90"/>
@@ -1307,9 +1234,9 @@ design rules under a new name.</description>
 </element>
 <element name="C9" library="my_rcl" package="1608C" value="0.1u" x="26.035" y="27.305" smashed="yes" rot="MR90">
 <attribute name="NAME" x="27.035" y="25.705" size="0.8128" layer="26" rot="MR90"/>
-<attribute name="VALUE" x="22.8475" y="27.2" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
+<attribute name="VALUE" x="22.8475" y="26.8825" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
 </element>
-<element name="C16" library="my_rcl" package="E2,5-8" value="35V100u" x="45.72" y="11.43" smashed="yes" rot="R270">
+<element name="C16" library="my_rcl" package="E2.5-8" value="100u 35V" x="45.72" y="11.43" smashed="yes" rot="R270">
 <attribute name="NAME" x="47.752" y="8.382" size="0.8128" layer="25" ratio="10" rot="R270"/>
 <attribute name="VALUE" x="48.387" y="16.51" size="0.8128" layer="27" font="vector" ratio="15" rot="R180"/>
 </element>
@@ -1317,56 +1244,56 @@ design rules under a new name.</description>
 <attribute name="NAME" x="35.195" y="21.285" size="0.8128" layer="26" rot="MR270"/>
 <attribute name="VALUE" x="36.56625" y="13.665" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
-<element name="C3" library="my_rcl" package="3216" value="0.1uX" x="-5.715" y="55.88" smashed="yes" rot="MR180">
-<attribute name="NAME" x="-13.716" y="51.1175" size="0.8128" layer="26" ratio="10" rot="MR180"/>
+<element name="C3" library="my_rcl" package="3216" value="0.1uX" x="12.3825" y="55.88" smashed="yes" rot="MR180">
+<attribute name="NAME" x="4.3815" y="51.1175" size="0.8128" layer="26" ratio="10" rot="MR180"/>
 </element>
-<element name="C32" library="my_rcl" package="1608C" value="DNP" x="62.5475" y="9.36625" smashed="yes" rot="MR0">
-<attribute name="NAME" x="64.1475" y="10.36625" size="0.8128" layer="26" rot="MR0"/>
-<attribute name="VALUE" x="63.5125" y="10.42375" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
+<element name="C32" library="my_rcl" package="1608C" value="DNP" x="67.6275" y="2.8575" smashed="yes" rot="MR0">
+<attribute name="NAME" x="69.2275" y="3.8575" size="0.8128" layer="26" rot="MR0"/>
+<attribute name="VALUE" x="66.6625" y="1.8" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
 </element>
 <element name="R21" library="my_rcl" package="1608" value="10k" x="84.455" y="45.4025" smashed="yes" rot="MR0">
 <attribute name="NAME" x="86.055" y="46.4025" size="0.8128" layer="26" rot="MR0"/>
 <attribute name="VALUE" x="85.42" y="46.46" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
 </element>
-<element name="C14" library="my_rcl" package="3216" value="1kV 0.22u" x="32.7025" y="48.26" smashed="yes" rot="MR0">
+<element name="C14" library="my_rcl" package="3216" value="0.22u 250V" x="32.7025" y="48.26" smashed="yes" rot="MR0">
 <attribute name="NAME" x="33.9725" y="49.53" size="0.8128" layer="26" rot="MR0"/>
-<attribute name="VALUE" x="35.8775" y="49.8475" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
+<attribute name="VALUE" x="30.48" y="50.4825" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
 </element>
-<element name="V1" library="my_rcl" package="V050" value="Varistor" x="-10.795" y="29.845" smashed="yes">
-<attribute name="NAME" x="-18.796" y="34.6075" size="0.8128" layer="25" ratio="10"/>
-<attribute name="VALUE" x="-5.207" y="27.8765" size="0.8128" layer="27" font="vector" ratio="15" rot="R90"/>
+<element name="V1" library="my_rcl" package="V050" value="Varistor" x="7.62" y="29.845" smashed="yes">
+<attribute name="NAME" x="-0.381" y="34.6075" size="0.8128" layer="25" ratio="10"/>
+<attribute name="VALUE" x="13.208" y="27.8765" size="0.8128" layer="27" font="vector" ratio="15" rot="R90"/>
 </element>
-<element name="D5" library="my_rcl" package="D1608" value="POWER" x="71.755" y="3.175" smashed="yes">
-<attribute name="NAME" x="70.955" y="4.1425" size="0.8128" layer="25"/>
-<attribute name="VALUE" x="70.16125" y="4.3825" size="0.8128" layer="27" font="vector" ratio="15"/>
+<element name="D5" library="my_rcl" package="LED2.5" value="POWER" x="63.5" y="2.54" smashed="yes" rot="R180">
+<attribute name="NAME" x="64.3" y="1.5725" size="0.8128" layer="25" rot="R180"/>
+<attribute name="VALUE" x="65.09375" y="5.7775" size="0.8128" layer="27" font="vector" ratio="15" rot="R180"/>
 </element>
-<element name="R29" library="my_rcl" package="1608" value="10k" x="67.945" y="3.175" smashed="yes">
-<attribute name="NAME" x="66.345" y="4.175" size="0.8128" layer="25"/>
-<attribute name="VALUE" x="66.98" y="4.39125" size="0.8128" layer="27" font="vector" ratio="15"/>
+<element name="R29" library="my_rcl" package="1608" value="10k" x="60.0075" y="4.445" smashed="yes" rot="MR270">
+<attribute name="NAME" x="59.0075" y="6.045" size="0.8128" layer="26" rot="MR270"/>
+<attribute name="VALUE" x="57.83875" y="5.41" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
 <element name="T3" library="my_rcl" package="BETD34LLC" value="TRANSFORMAER_FLYBACK-ETD34" x="59.69" y="38.1" smashed="yes">
 <attribute name="NAME" x="43.69" y="55.1" size="1.27" layer="25"/>
 </element>
-<element name="C4" library="my_rcl" package="3216" value="0.1uX" x="-5.715" y="52.07" smashed="yes" rot="MR180">
-<attribute name="NAME" x="-9.271" y="50.165" size="0.8128" layer="26" ratio="10" rot="MR180"/>
-<attribute name="VALUE" x="-7.366" y="58.293" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
+<element name="C4" library="my_rcl" package="3216" value="0.1uX" x="12.3825" y="52.07" smashed="yes" rot="MR180">
+<attribute name="NAME" x="8.8265" y="50.165" size="0.8128" layer="26" ratio="10" rot="MR180"/>
+<attribute name="VALUE" x="10.7315" y="58.293" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
 </element>
-<element name="R1" library="my_rcl" package="2012" value="10" x="-1.27" y="55.88" smashed="yes" rot="MR0">
-<attribute name="NAME" x="0.13" y="53.88" size="0.8128" layer="26" rot="MR0"/>
+<element name="R1" library="my_rcl" package="2012" value="10" x="17.145" y="55.88" smashed="yes" rot="MR0">
+<attribute name="NAME" x="18.545" y="53.88" size="0.8128" layer="26" rot="MR0"/>
 </element>
-<element name="R2" library="my_rcl" package="2012" value="10" x="-1.27" y="52.07" smashed="yes" rot="MR0">
-<attribute name="NAME" x="0.13" y="50.07" size="0.8128" layer="26" rot="MR0"/>
-<attribute name="VALUE" x="-0.8225" y="57.28" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
+<element name="R2" library="my_rcl" package="2012" value="10" x="17.145" y="52.07" smashed="yes" rot="MR0">
+<attribute name="NAME" x="18.545" y="50.07" size="0.8128" layer="26" rot="MR0"/>
+<attribute name="VALUE" x="17.5925" y="57.28" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
 </element>
 <element name="IC1" library="my_ic" package="SO16-LACK3-13" value="UCC256402" x="32.385" y="26.67" smashed="yes" rot="MR0">
 <attribute name="NAME" x="37.465" y="24.13" size="0.8128" layer="26" ratio="10" rot="MR90"/>
-<attribute name="VALUE" x="38.735" y="29.845" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
+<attribute name="VALUE" x="37.7825" y="23.8125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
-<element name="R4" library="my_rcl" package="1608" value="240k" x="40.64" y="26.3525" smashed="yes" rot="MR90">
+<element name="R4" library="my_rcl" package="1608" value="100k" x="40.64" y="26.3525" smashed="yes" rot="MR90">
 <attribute name="NAME" x="42.164" y="23.3045" size="0.8128" layer="26" ratio="10" rot="MR90"/>
 <attribute name="VALUE" x="41.91" y="24.7269" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
-<element name="R6" library="my_rcl" package="1608" value="6.8k" x="36.195" y="15.875" smashed="yes" rot="MR90">
+<element name="R6" library="my_rcl" package="1608" value="5.1k" x="36.195" y="15.875" smashed="yes" rot="MR90">
 <attribute name="NAME" x="37.195" y="14.275" size="0.8128" layer="26" rot="MR90"/>
 <attribute name="VALUE" x="36.56625" y="10.49" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
@@ -1378,13 +1305,13 @@ design rules under a new name.</description>
 <attribute name="NAME" x="25.765" y="14.275" size="0.8128" layer="26" rot="MR90"/>
 <attribute name="VALUE" x="25.13625" y="10.49" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
-<element name="C10" library="my_rcl" package="1608C" value="1u" x="24.13" y="29.21" smashed="yes" rot="MR270">
+<element name="C10" library="my_rcl" package="1608C" value="0.47u" x="24.13" y="29.21" smashed="yes" rot="MR270">
 <attribute name="NAME" x="23.13" y="30.81" size="0.8128" layer="26" rot="MR270"/>
-<attribute name="VALUE" x="23.0725" y="29.8575" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
+<attribute name="VALUE" x="23.0725" y="30.4925" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
 <element name="C19" library="my_rcl" package="3216" value="100p 1kV" x="54.9275" y="19.685" smashed="yes" rot="MR270">
 <attribute name="NAME" x="53.0225" y="23.241" size="0.8128" layer="26" ratio="10" rot="MR270"/>
-<attribute name="VALUE" x="55.27675" y="16.891" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
+<attribute name="VALUE" x="55.27675" y="17.2085" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
 <element name="C20" library="my_rcl" package="1608C" value="6.8n" x="28.575" y="19.685" smashed="yes" rot="MR270">
 <attribute name="NAME" x="27.575" y="21.285" size="0.8128" layer="26" rot="MR270"/>
@@ -1418,7 +1345,7 @@ design rules under a new name.</description>
 <attribute name="NAME" x="29.48" y="17.475" size="0.8128" layer="26" rot="MR270"/>
 <attribute name="VALUE" x="30.85125" y="10.49" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
-<element name="R14" library="my_rcl" package="1608" value="120" x="34.29" y="15.875" smashed="yes" rot="MR90">
+<element name="R14" library="my_rcl" package="1608" value="180" x="34.29" y="15.875" smashed="yes" rot="MR90">
 <attribute name="NAME" x="35.29" y="14.275" size="0.8128" layer="26" rot="MR90"/>
 <attribute name="VALUE" x="34.66125" y="10.49" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
@@ -1428,12 +1355,12 @@ design rules under a new name.</description>
 </element>
 <element name="C12" library="my_rcl" package="2012" value="10u" x="25.0825" y="24.13" smashed="yes" rot="MR0">
 <attribute name="NAME" x="26.4825" y="22.13" size="0.8128" layer="26" rot="MR0"/>
-<attribute name="VALUE" x="21.1425" y="24.635" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
+<attribute name="VALUE" x="26.165" y="22.0375" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
 </element>
 <element name="Q1" library="my_ic" package="NMOS-FET_HALF" value="200V 3A" x="29.845" y="54.61" smashed="yes">
 <attribute name="NAME" x="17.145" y="50.8" size="1.016" layer="25"/>
 </element>
-<element name="R5" library="my_rcl" package="1608" value="240k" x="40.64" y="22.5425" smashed="yes" rot="MR90">
+<element name="R5" library="my_rcl" package="1608" value="100k" x="40.64" y="22.5425" smashed="yes" rot="MR90">
 <attribute name="NAME" x="41.64" y="20.9425" size="0.8128" layer="26" rot="MR90"/>
 <attribute name="VALUE" x="41.6975" y="20.9425" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
@@ -1455,21 +1382,21 @@ design rules under a new name.</description>
 <element name="C28" library="my_rcl" package="2012-2" value="1u" x="92.71" y="46.99" smashed="yes" rot="MR90">
 <attribute name="NAME" x="93.98" y="45.72" size="0.8128" layer="26" rot="MR90"/>
 </element>
-<element name="R3" library="my_rcl" package="THERMISTOR090" value="Thermistor" x="8.255" y="43.815" smashed="yes">
-<attribute name="NAME" x="4.699" y="45.72" size="0.8128" layer="25" ratio="10"/>
-<attribute name="VALUE" x="5.334" y="45.847" size="0.8128" layer="27" font="vector" ratio="15"/>
+<element name="R3" library="my_rcl" package="THERMISTOR090" value="Thermistor" x="22.86" y="43.815" smashed="yes" rot="R270">
+<attribute name="NAME" x="24.765" y="47.371" size="0.8128" layer="25" ratio="10" rot="R270"/>
+<attribute name="VALUE" x="24.892" y="46.736" size="0.8128" layer="27" font="vector" ratio="15" rot="R270"/>
 </element>
-<element name="C38" library="my_rcl" package="2012" value="10u" x="72.39" y="3.81" smashed="yes" rot="MR180">
-<attribute name="NAME" x="70.79" y="2.81" size="0.8128" layer="26" rot="MR180"/>
-<attribute name="VALUE" x="73.0375" y="1.6925" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
+<element name="C38" library="my_rcl" package="3216" value="10u" x="72.0725" y="3.175" smashed="yes" rot="MR0">
+<attribute name="NAME" x="73.6725" y="4.175" size="0.8128" layer="26" rot="MR0"/>
+<attribute name="VALUE" x="71.1075" y="1.8" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
 </element>
 <element name="FB2" library="my_rcl" package="3216-FB" value="FB" x="41.91" y="50.8" smashed="yes" rot="MR180">
 <attribute name="NAME" x="40.71" y="49.2" size="0.8128" layer="26" rot="MR180"/>
 <attribute name="VALUE" x="41.345" y="53.2" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
 </element>
-<element name="T1" library="my_rcl" package="COMMON_FILTER__SMALL" value="CMF" x="-8.255" y="13.97" smashed="yes" rot="R180">
-<attribute name="NAME" x="-18.255" y="16.47" size="1.016" layer="25" rot="R270"/>
-<attribute name="VALUE" x="0.1775" y="15.4975" size="1.016" layer="27" font="vector" ratio="15" rot="R270"/>
+<element name="T1" library="my_rcl" package="COMMON_FILTER__SMALL" value="CMF" x="10.16" y="13.97" smashed="yes" rot="R180">
+<attribute name="NAME" x="0.16" y="16.47" size="1.016" layer="25" rot="R270"/>
+<attribute name="VALUE" x="18.5925" y="15.4975" size="1.016" layer="27" font="vector" ratio="15" rot="R270"/>
 </element>
 <element name="C39" library="my_rcl" package="2012-2" value="10u" x="83.185" y="16.1925" smashed="yes" rot="MR270">
 <attribute name="NAME" x="81.915" y="17.4625" size="0.8128" layer="26" rot="MR270"/>
@@ -1481,9 +1408,9 @@ design rules under a new name.</description>
 <attribute name="NAME" x="58.055" y="21.285" size="0.8128" layer="26" rot="MR270"/>
 <attribute name="VALUE" x="60.1125" y="19.0375" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
-<element name="J1" library="my_rcl" package="2012-3-J" value="FBSEL" x="75.8825" y="6.35" smashed="yes" rot="MR270">
-<attribute name="NAME" x="77.8825" y="7.75" size="0.8128" layer="26" rot="MR270"/>
-<attribute name="VALUE" x="76.22875" y="11.56" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
+<element name="J1" library="my_rcl" package="2012-3-J" value="FBSEL" x="75.565" y="6.0325" smashed="yes" rot="MR270">
+<attribute name="NAME" x="77.565" y="7.4325" size="0.8128" layer="26" rot="MR270"/>
+<attribute name="VALUE" x="76.80625" y="4.6325" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
 <element name="D6" library="my_rcl" package="SOD323" value="DHG" x="37.465" y="36.03625" smashed="yes" rot="MR0">
 <attribute name="NAME" x="38.735" y="37.30625" size="0.8128" layer="26" rot="MR0"/>
@@ -1501,81 +1428,18 @@ design rules under a new name.</description>
 <attribute name="NAME" x="25.0825" y="34.76625" size="0.8128" layer="26" rot="MR180"/>
 <attribute name="VALUE" x="25.24125" y="37.94125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
 </element>
-<element name="S1" library="my_rcl" package="SPARK-GAP-1MM" value="SPARK-GAP" x="-11.1125" y="13.97" smashed="yes" rot="MR270"/>
-<element name="S2" library="my_rcl" package="SPARK-GAP-1MM" value="SPARK-GAP" x="-5.3975" y="13.97" smashed="yes" rot="MR270"/>
+<element name="S1" library="my_rcl" package="SPARK-GAP-1MM" value="SPARK-GAP" x="7.3025" y="13.97" smashed="yes" rot="MR270"/>
+<element name="S2" library="my_rcl" package="SPARK-GAP-1MM" value="SPARK-GAP" x="13.0175" y="13.97" smashed="yes" rot="MR270"/>
 <element name="S3" library="my_rcl" package="SPARK-GAP-4MM" value="SPARK-GAP-4MM" x="64.135" y="16.51" smashed="yes" rot="MR0"/>
-<element name="Q3" library="my_ic" package="TO-220" value="NMOS" x="10.16" y="48.26" smashed="yes">
-<attribute name="NAME" x="6.985" y="51.7525" size="0.8128" layer="25"/>
-<attribute name="VALUE" x="13.97" y="47.9425" size="0.8128" layer="27" font="vector" ratio="15"/>
-</element>
-<element name="R32" library="my_rcl" package="1608" value="15k" x="9.8425" y="37.1475" smashed="yes" rot="MR180">
-<attribute name="NAME" x="8.2425" y="36.1475" size="0.8128" layer="26" rot="MR180"/>
-<attribute name="VALUE" x="8.8775" y="36.09" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
-</element>
-<element name="R33" library="my_rcl" package="1608" value="240k" x="4.7625" y="38.735" smashed="yes" rot="MR0">
-<attribute name="NAME" x="6.3625" y="39.735" size="0.8128" layer="26" rot="MR0"/>
-<attribute name="VALUE" x="6.045" y="39.7925" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
-</element>
-<element name="R34" library="my_rcl" package="1608" value="240k" x="4.7625" y="35.2425" smashed="yes" rot="MR180">
-<attribute name="NAME" x="3.1625" y="34.2425" size="0.8128" layer="26" rot="MR180"/>
-<attribute name="VALUE" x="3.48" y="34.185" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
-</element>
-<element name="C43" library="my_rcl" package="E3,5-8" value="200V10u" x="7.62" y="36.83" smashed="yes" rot="R270">
-<attribute name="NAME" x="9.652" y="33.782" size="0.8128" layer="25" ratio="10" rot="R270"/>
-<attribute name="VALUE" x="12.7" y="34.163" size="0.8128" layer="27" font="vector" ratio="15" rot="R90"/>
-</element>
-<element name="C44" library="my_rcl" package="E5-16A3" value="200V220u" x="31.75" y="40.64" smashed="yes">
+<element name="C44" library="my_rcl" package="E5-16A3" value="220uF 200V" x="31.75" y="40.64" smashed="yes">
 <attribute name="NAME" x="34.798" y="42.672" size="0.8128" layer="25" ratio="10"/>
-<attribute name="VALUE" x="29.718" y="38.1" size="0.8128" layer="27" font="vector" ratio="15"/>
-</element>
-<element name="HT1" library="my_connector" package="HEATSINK1-2" value="HEATSINK-1-2" x="10.16" y="51.7525" smashed="yes">
-<attribute name="NAME" x="6.35" y="59.3725" size="1.27" layer="25"/>
-</element>
-<element name="FB4" library="my_rcl" package="1608-FB" value="FB" x="3.175" y="52.705" smashed="yes" rot="MR0">
-<attribute name="NAME" x="4.775" y="53.705" size="0.8128" layer="26" rot="MR0"/>
-<attribute name="VALUE" x="3.505" y="50.905" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
-</element>
-<element name="C45" library="my_rcl" package="E5-10" value="200V47uF" x="17.78" y="30.7975" smashed="yes" rot="R90">
-<attribute name="NAME" x="14.6177" y="35.5854" size="0.8128" layer="25" ratio="10" rot="R90"/>
-<attribute name="VALUE" x="20.447" y="28.448" size="0.8128" layer="27" font="vector" ratio="15" rot="R90"/>
-</element>
-<element name="C46" library="my_rcl" package="E5-10" value="200V47uF" x="7.62" y="27.305" smashed="yes" rot="R90">
-<attribute name="NAME" x="4.4577" y="32.0929" size="0.8128" layer="25" ratio="10" rot="R90"/>
-<attribute name="VALUE" x="10.287" y="24.9555" size="0.8128" layer="27" font="vector" ratio="15" rot="R90"/>
-</element>
-<element name="C47" library="my_rcl" package="E5-10" value="200V47uF" x="17.78" y="20.32" smashed="yes" rot="R90">
-<attribute name="NAME" x="14.6177" y="25.1079" size="0.8128" layer="25" ratio="10" rot="R90"/>
-<attribute name="VALUE" x="14.478" y="23.3045" size="0.8128" layer="27" font="vector" ratio="15" rot="R270"/>
-</element>
-<element name="C48" library="my_rcl" package="E5-10" value="200V47uF" x="7.62" y="16.51" smashed="yes" rot="R90">
-<attribute name="NAME" x="4.4577" y="21.2979" size="0.8128" layer="25" ratio="10" rot="R90"/>
-<attribute name="VALUE" x="10.6045" y="13.843" size="0.8128" layer="27" font="vector" ratio="15" rot="R90"/>
-</element>
-<element name="C49" library="my_rcl" package="E5-10" value="200V47uF" x="15.875" y="9.8425" smashed="yes" rot="R270">
-<attribute name="NAME" x="19.0373" y="5.0546" size="0.8128" layer="25" ratio="10" rot="R270"/>
-<attribute name="VALUE" x="22.0345" y="6.858" size="0.8128" layer="27" font="vector" ratio="15" rot="R90"/>
-</element>
-<element name="FB5" library="my_rcl" package="1608-FB" value="FB" x="7.9375" y="41.5925" smashed="yes" rot="MR90">
-<attribute name="NAME" x="8.9375" y="39.9925" size="0.8128" layer="26" rot="MR90"/>
-<attribute name="VALUE" x="7.4075" y="43.485" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
-</element>
-<element name="R35" library="my_rcl" package="1608" value="15k" x="10.795" y="40.005" smashed="yes" rot="MR90">
-<attribute name="NAME" x="11.795" y="38.405" size="0.8128" layer="26" rot="MR90"/>
-<attribute name="VALUE" x="11.8525" y="39.04" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
+<attribute name="VALUE" x="28.448" y="38.1" size="0.8128" layer="27" font="vector" ratio="15"/>
 </element>
 <element name="L3" library="my_rcl" package="3225-2" value="4.7uH" x="85.725" y="20.955" smashed="yes" rot="MR270">
 <attribute name="NAME" x="84.455" y="22.225" size="0.8128" layer="26" rot="MR270"/>
 </element>
 <element name="L4" library="my_rcl" package="3225-2" value="4.7uH" x="94.615" y="20.955" smashed="yes" rot="MR270">
 <attribute name="NAME" x="93.345" y="22.225" size="0.8128" layer="26" rot="MR270"/>
-</element>
-<element name="D8" library="my_rcl" package="SOD123" value="12V" x="10.16" y="51.1175" smashed="yes" rot="MR0">
-<attribute name="NAME" x="11.43" y="52.3875" size="0.8128" layer="26" rot="MR0"/>
-<attribute name="VALUE" x="12.3825" y="51.435" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
-</element>
-<element name="C50" library="my_rcl" package="3216" value="1kV 0.22u" x="16.51" y="36.195" smashed="yes" rot="MR180">
-<attribute name="NAME" x="15.31" y="34.595" size="0.8128" layer="26" rot="MR180"/>
-<attribute name="VALUE" x="15.31" y="38.595" size="0.8128" layer="28" rot="MR180"/>
 </element>
 <element name="L5" library="my_rcl" package="3225-2" value="L" x="77.1525" y="35.8775" smashed="yes" rot="MR180">
 <attribute name="NAME" x="75.8825" y="34.6075" size="0.8128" layer="26" rot="MR180"/>
@@ -1585,13 +1449,17 @@ design rules under a new name.</description>
 <attribute name="NAME" x="75.8825" y="39.0525" size="0.8128" layer="26" rot="MR180"/>
 <attribute name="VALUE" x="76.835" y="42.8625" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
 </element>
-<element name="D9" library="my_rcl" package="SOD323" value="6.8V" x="66.3575" y="3.4925" smashed="yes" rot="MR180">
-<attribute name="NAME" x="65.0875" y="2.2225" size="0.8128" layer="26" rot="MR180"/>
-<attribute name="VALUE" x="65.0875" y="2.54" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
+<element name="D9" library="my_rcl" package="SOD323" value="6.8V" x="64.4525" y="5.715" smashed="yes" rot="MR270">
+<attribute name="NAME" x="63.1825" y="6.985" size="0.8128" layer="26" rot="MR270"/>
+<attribute name="VALUE" x="63.97625" y="3.96875" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
-<element name="R36" library="my_rcl" package="1608" value="1k" x="71.4375" y="10.16" smashed="yes" rot="MR270">
-<attribute name="NAME" x="70.4375" y="11.76" size="0.8128" layer="26" rot="MR270"/>
-<attribute name="VALUE" x="71.225" y="14.5925" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
+<element name="R36" library="my_rcl" package="1608" value="1k" x="68.58" y="10.16" smashed="yes" rot="MR90">
+<attribute name="NAME" x="69.58" y="8.56" size="0.8128" layer="26" rot="MR90"/>
+<attribute name="VALUE" x="68.20875" y="12.0525" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
+</element>
+<element name="R24" library="my_rcl" package="1608" value="DNP" x="70.8025" y="10.16" smashed="yes" rot="MR270">
+<attribute name="NAME" x="69.8025" y="11.76" size="0.8128" layer="26" rot="MR270"/>
+<attribute name="VALUE" x="70.59" y="14.5925" size="0.8128" layer="28" font="vector" ratio="15" rot="MR90"/>
 </element>
 </elements>
 <signals>
@@ -1599,46 +1467,46 @@ design rules under a new name.</description>
 <contactref element="TP1" pad="1"/>
 <contactref element="T1" pad="4"/>
 <contactref element="S1" pad="2"/>
-<wire x1="-11.1125" y1="11.97" x2="-11.1125" y2="10.6125" width="1.27" layer="16"/>
-<wire x1="-11.255" y1="10.47" x2="-11.1125" y2="10.6125" width="1.27" layer="16"/>
-<wire x1="-7.62" y1="5.08" x2="-7.62" y2="2.54" width="2.032" layer="16"/>
-<wire x1="-11.255" y1="10.47" x2="-11.1125" y2="10.3275" width="2.032" layer="16"/>
-<wire x1="-11.1125" y1="10.3275" x2="-11.1125" y2="8.5725" width="2.032" layer="16"/>
-<wire x1="-11.1125" y1="8.5725" x2="-7.62" y2="5.08" width="2.032" layer="16"/>
+<wire x1="7.3025" y1="11.97" x2="7.3025" y2="10.6125" width="1.27" layer="16"/>
+<wire x1="7.16" y1="10.47" x2="7.3025" y2="10.6125" width="1.27" layer="16"/>
+<wire x1="10.16" y1="5.715" x2="10.16" y2="2.54" width="2.032" layer="16"/>
+<wire x1="7.16" y1="10.47" x2="7.3025" y2="10.3275" width="2.032" layer="16"/>
+<wire x1="7.3025" y1="10.3275" x2="7.3025" y2="8.5725" width="2.032" layer="16"/>
+<wire x1="7.3025" y1="8.5725" x2="10.16" y2="5.715" width="2.032" layer="16"/>
 </signal>
 <signal name="N$4">
 <contactref element="D1" pad="3"/>
 <contactref element="C3" pad="1"/>
 <contactref element="T2" pad="2"/>
-<wire x1="-7.015" y1="55.88" x2="-8.5725" y2="55.88" width="0.9144" layer="16"/>
-<wire x1="-10.16" y1="54.2925" x2="-8.5725" y2="55.88" width="0.9144" layer="16"/>
-<wire x1="-10.16" y1="54.2925" x2="-10.16" y2="44.45" width="0.9144" layer="16"/>
+<wire x1="11.0825" y1="55.88" x2="9.8425" y2="55.88" width="0.9144" layer="16"/>
+<wire x1="8.255" y1="54.2925" x2="9.8425" y2="55.88" width="0.9144" layer="16"/>
+<wire x1="8.255" y1="54.2925" x2="8.255" y2="44.45" width="0.9144" layer="16"/>
 <contactref element="T2" pad="6"/>
-<wire x1="0" y1="36.87" x2="-5.4375" y2="36.87" width="2.032" layer="16"/>
-<wire x1="-5.4375" y1="38.37" x2="-5.4375" y2="36.87" width="2.032" layer="16"/>
-<wire x1="-5.4775" y1="35.41" x2="-5.4375" y2="35.45" width="2.032" layer="16"/>
-<wire x1="-5.4375" y1="35.45" x2="-5.4375" y2="36.87" width="2.032" layer="16"/>
-<wire x1="-5.4775" y1="38.41" x2="-5.4375" y2="38.37" width="2.032" layer="16"/>
-<wire x1="-5.795" y1="40.085" x2="-5.795" y2="38.7275" width="0.9144" layer="16"/>
-<wire x1="-5.795" y1="38.7275" x2="-5.4775" y2="38.41" width="0.9144" layer="16"/>
-<wire x1="-10.16" y1="44.45" x2="-5.795" y2="40.085" width="0.9144" layer="16"/>
+<wire x1="18.415" y1="36.87" x2="12.9775" y2="36.87" width="2.032" layer="16"/>
+<wire x1="12.9775" y1="38.37" x2="12.9775" y2="36.87" width="2.032" layer="16"/>
+<wire x1="12.9375" y1="35.41" x2="12.9775" y2="35.45" width="2.032" layer="16"/>
+<wire x1="12.9775" y1="35.45" x2="12.9775" y2="36.87" width="2.032" layer="16"/>
+<wire x1="12.9375" y1="38.41" x2="12.9775" y2="38.37" width="2.032" layer="16"/>
+<wire x1="12.62" y1="40.085" x2="12.62" y2="38.7275" width="0.9144" layer="16"/>
+<wire x1="12.62" y1="38.7275" x2="12.9375" y2="38.41" width="0.9144" layer="16"/>
+<wire x1="8.255" y1="44.45" x2="12.62" y2="40.085" width="0.9144" layer="16"/>
 </signal>
 <signal name="N$5">
 <contactref element="D1" pad="2"/>
 <contactref element="T2" pad="3"/>
 <contactref element="C4" pad="1"/>
-<wire x1="-7.015" y1="52.07" x2="-7.015" y2="49.9475" width="0.9144" layer="16"/>
-<wire x1="-7.015" y1="49.9475" x2="-5.4775" y2="48.41" width="0.9144" layer="16"/>
-<wire x1="-5.4775" y1="48.41" x2="-5.3975" y2="48.33" width="2.032" layer="16"/>
-<wire x1="-5.3975" y1="44.7675" x2="-2.54" y2="41.91" width="2.032" layer="16"/>
-<wire x1="0" y1="41.87" x2="-0.04" y2="41.91" width="2.032" layer="16"/>
-<wire x1="-0.04" y1="41.91" x2="-2.54" y2="41.91" width="2.032" layer="16"/>
+<wire x1="11.0825" y1="52.07" x2="11.0825" y2="50.265" width="0.9144" layer="16"/>
+<wire x1="11.0825" y1="50.265" x2="12.9375" y2="48.41" width="0.9144" layer="16"/>
+<wire x1="12.9375" y1="48.41" x2="13.0175" y2="48.33" width="2.032" layer="16"/>
+<wire x1="13.0175" y1="44.7675" x2="15.875" y2="41.91" width="2.032" layer="16"/>
+<wire x1="18.415" y1="41.87" x2="18.375" y2="41.91" width="2.032" layer="16"/>
+<wire x1="18.375" y1="41.91" x2="15.875" y2="41.91" width="2.032" layer="16"/>
 <contactref element="T2" pad="7"/>
-<wire x1="-5.4775" y1="45.41" x2="-5.3975" y2="45.33" width="2.032" layer="16"/>
-<wire x1="-5.3975" y1="45.33" x2="-5.3975" y2="44.7675" width="2.032" layer="16"/>
-<wire x1="-5.4775" y1="45.41" x2="-5.3975" y2="45.49" width="2.032" layer="16"/>
-<wire x1="-5.3975" y1="48.33" x2="-5.4775" y2="48.41" width="2.032" layer="16"/>
-<wire x1="-5.3975" y1="45.49" x2="-5.3975" y2="48.33" width="2.032" layer="16"/>
+<wire x1="12.9375" y1="45.41" x2="13.0175" y2="45.33" width="2.032" layer="16"/>
+<wire x1="13.0175" y1="45.33" x2="13.0175" y2="44.7675" width="2.032" layer="16"/>
+<wire x1="12.9375" y1="45.41" x2="13.0175" y2="45.49" width="2.032" layer="16"/>
+<wire x1="13.0175" y1="48.33" x2="12.9375" y2="48.41" width="2.032" layer="16"/>
+<wire x1="13.0175" y1="45.49" x2="13.0175" y2="48.33" width="2.032" layer="16"/>
 </signal>
 <signal name="VH_FIL">
 <contactref element="IC1" pad="1"/>
@@ -1653,58 +1521,36 @@ design rules under a new name.</description>
 <wire x1="38.735" y1="24.765" x2="38.1" y2="24.13" width="0.6096" layer="16"/>
 <wire x1="40.5875" y1="27.305" x2="39.37" y2="27.305" width="0.6096" layer="16"/>
 <wire x1="38.735" y1="26.67" x2="38.735" y2="24.765" width="0.6096" layer="16"/>
-<wire x1="37.465" y1="54.61" x2="36.195" y2="53.34" width="2.032" layer="1"/>
-<via x="36.83" y="48.895" extent="1-16" drill="0.35"/>
-<via x="35.56" y="48.895" extent="1-16" drill="0.35"/>
-<wire x1="36.195" y1="53.34" x2="36.195" y2="46.6725" width="2.032" layer="1"/>
-<wire x1="36.195" y1="46.0375" x2="36.195" y2="46.6725" width="2.032" layer="1"/>
-<via x="35.56" y="47.625" extent="1-16" drill="0.35"/>
-<via x="36.83" y="47.625" extent="1-16" drill="0.35"/>
-<wire x1="36.83" y1="48.895" x2="36.195" y2="48.895" width="0.3048" layer="1"/>
-<wire x1="36.195" y1="48.895" x2="35.56" y2="48.895" width="0.3048" layer="1"/>
+<wire x1="37.465" y1="54.61" x2="35.8775" y2="53.0225" width="2.032" layer="1"/>
+<via x="36.5125" y="48.895" extent="1-16" drill="0.35"/>
+<via x="35.2425" y="48.895" extent="1-16" drill="0.35"/>
+<wire x1="35.8775" y1="53.0225" x2="35.8775" y2="46.99" width="2.032" layer="1"/>
+<wire x1="35.8775" y1="45.72" x2="35.8775" y2="46.99" width="2.032" layer="1"/>
+<via x="35.2425" y="47.625" extent="1-16" drill="0.35"/>
+<via x="36.5125" y="47.625" extent="1-16" drill="0.35"/>
+<wire x1="36.5125" y1="48.895" x2="36.195" y2="48.895" width="0.3048" layer="1"/>
+<wire x1="36.195" y1="48.895" x2="35.8775" y2="48.895" width="0.3048" layer="1"/>
+<wire x1="35.8775" y1="48.895" x2="35.2425" y2="48.895" width="0.3048" layer="1"/>
 <wire x1="41.275" y1="30.1625" x2="42.545" y2="31.4325" width="0.6096" layer="16"/>
 <wire x1="42.545" y1="31.4325" x2="42.545" y2="36.195" width="0.6096" layer="16"/>
-<contactref element="Q3" pad="3"/>
 <contactref element="C44" pad="+"/>
-<wire x1="35.5" y1="40.64" x2="36.195" y2="41.335" width="2.032" layer="1"/>
-<wire x1="36.195" y1="41.335" x2="36.195" y2="46.0375" width="2.032" layer="1"/>
-<wire x1="36.195" y1="46.0375" x2="36.195" y2="48.895" width="2.032" layer="1"/>
-<wire x1="35.5" y1="40.64" x2="34.23" y2="40.64" width="2.032" layer="1"/>
-<wire x1="34.23" y1="40.64" x2="31.055" y2="43.815" width="2.032" layer="1"/>
-<wire x1="31.055" y1="43.815" x2="25.7175" y2="43.815" width="2.032" layer="1"/>
-<wire x1="21.2725" y1="48.26" x2="25.7175" y2="43.815" width="2.032" layer="1"/>
+<wire x1="35.5" y1="40.64" x2="35.8775" y2="41.0175" width="2.032" layer="1"/>
+<wire x1="35.8775" y1="45.72" x2="35.8775" y2="41.0175" width="2.032" layer="1"/>
+<wire x1="35.8775" y1="45.72" x2="35.8775" y2="48.895" width="2.032" layer="1"/>
+<wire x1="35.5" y1="40.64" x2="33.595" y2="40.64" width="2.032" layer="1"/>
+<wire x1="33.595" y1="40.64" x2="30.42" y2="43.815" width="2.032" layer="1"/>
 <wire x1="38.1" y1="40.64" x2="35.5" y2="40.64" width="0.6096" layer="16"/>
 <wire x1="42.545" y1="36.195" x2="38.1" y2="40.64" width="0.6096" layer="16"/>
-<contactref element="D8" pad="1"/>
-<wire x1="12.7" y1="48.26" x2="12.7" y2="49.8475" width="0.6096" layer="16"/>
-<wire x1="12.7" y1="49.8475" x2="11.56" y2="50.9875" width="0.6096" layer="16"/>
-<wire x1="11.56" y1="50.9875" x2="11.56" y2="51.1175" width="0.6096" layer="16"/>
-<polygon width="0.127" layer="16" isolate="0.3048" thermals="no">
-<vertex x="18.415" y="49.2125"/>
-<vertex x="18.415" y="47.3075"/>
-<vertex x="20.955" y="47.3075"/>
-<vertex x="20.955" y="49.2125"/>
-</polygon>
-<polygon width="0.127" layer="1" isolate="0.3048" thermals="no">
-<vertex x="20.955" y="49.2125"/>
-<vertex x="20.955" y="47.3075"/>
-<vertex x="18.415" y="47.3075"/>
-<vertex x="18.415" y="49.2125"/>
-</polygon>
 <contactref element="C14" pad="1"/>
 <polygon width="0.3048" layer="16" thermals="no">
-<vertex x="37.1475" y="49.2125"/>
-<vertex x="37.1475" y="47.3075"/>
+<vertex x="36.83" y="49.2125"/>
+<vertex x="36.83" y="47.3075"/>
 <vertex x="33.655" y="47.3075"/>
 <vertex x="33.655" y="49.2125"/>
 </polygon>
-<via x="19.685" y="48.26" extent="1-16" drill="0.35"/>
-<via x="20.6375" y="48.895" extent="1-16" drill="0.35"/>
-<via x="20.6375" y="47.625" extent="1-16" drill="0.35"/>
-<via x="18.7325" y="47.625" extent="1-16" drill="0.35"/>
-<via x="18.7325" y="48.895" extent="1-16" drill="0.35"/>
-<wire x1="19.685" y1="48.26" x2="12.7" y2="48.26" width="2.032" layer="16"/>
-<wire x1="19.685" y1="48.26" x2="21.2725" y2="48.26" width="2.032" layer="1"/>
+<contactref element="R3" pad="2"/>
+<wire x1="30.42" y1="43.815" x2="25.4" y2="43.815" width="2.032" layer="1"/>
+<wire x1="25.4" y1="43.815" x2="22.86" y2="41.275" width="2.032" layer="1"/>
 </signal>
 <signal name="N$8">
 <contactref element="C22" pad="1"/>
@@ -1714,20 +1560,18 @@ design rules under a new name.</description>
 <contactref element="C19" pad="1"/>
 <wire x1="52.07" y1="34.47" x2="52.07" y2="20.985" width="0.6096" layer="16"/>
 <wire x1="54.9275" y1="20.985" x2="52.07" y2="20.985" width="0.6096" layer="16"/>
-<wire x1="39.37" y1="46.99" x2="40.64" y2="45.72" width="2.032" layer="16"/>
-<wire x1="40.64" y1="43.18" x2="40.64" y2="45.72" width="2.032" layer="16"/>
-<wire x1="45.69" y1="40.85" x2="42.97" y2="40.85" width="2.032" layer="16"/>
-<wire x1="42.97" y1="40.85" x2="40.64" y2="43.18" width="2.032" layer="16"/>
+<wire x1="45.69" y1="40.85" x2="45.51" y2="40.85" width="2.032" layer="16"/>
+<wire x1="45.51" y1="40.85" x2="39.37" y2="46.99" width="2.032" layer="16"/>
 </signal>
 <signal name="SW">
 <contactref element="Q1" pad="SW"/>
 <contactref element="R12" pad="2"/>
 <contactref element="C11" pad="2"/>
 <contactref element="IC1" pad="16"/>
-<via x="31.75" y="46.0375" extent="1-16" drill="0.6"/>
+<via x="32.0675" y="45.72" extent="1-16" drill="0.6"/>
 <wire x1="34.6075" y1="36.35375" x2="34.6075" y2="33.92" width="0.6096" layer="16"/>
-<wire x1="31.75" y1="46.0375" x2="31.75" y2="39.21125" width="0.6096" layer="16"/>
-<wire x1="31.75" y1="39.21125" x2="34.6075" y2="36.35375" width="0.6096" layer="16"/>
+<wire x1="32.0675" y1="45.72" x2="32.0675" y2="38.89375" width="0.6096" layer="16"/>
+<wire x1="32.0675" y1="38.89375" x2="34.6075" y2="36.35375" width="0.6096" layer="16"/>
 <contactref element="FB2" pad="1"/>
 <contactref element="C15" pad="1"/>
 <polygon width="0.3048" layer="16" thermals="no">
@@ -1745,8 +1589,9 @@ design rules under a new name.</description>
 <vertex x="30.7975" y="53.34"/>
 <vertex x="30.7975" y="55.245"/>
 </polygon>
-<wire x1="31.75" y1="52.705" x2="31.75" y2="46.0375" width="0.6096" layer="1"/>
-<wire x1="31.75" y1="52.705" x2="29.845" y2="54.61" width="0.6096" layer="1"/>
+<wire x1="32.385" y1="52.07" x2="32.385" y2="46.0375" width="0.6096" layer="1"/>
+<wire x1="32.385" y1="46.0375" x2="32.0675" y2="45.72" width="0.6096" layer="1"/>
+<wire x1="32.385" y1="52.07" x2="29.845" y2="54.61" width="0.6096" layer="1"/>
 <wire x1="34.6075" y1="33.92" x2="34.66" y2="33.92" width="0.4064" layer="16"/>
 <wire x1="34.6075" y1="33.92" x2="34.66" y2="33.92" width="0.4064" layer="16"/>
 <wire x1="40.27" y1="32.12" x2="40.3225" y2="32.12" width="0.4064" layer="16"/>
@@ -1767,7 +1612,7 @@ design rules under a new name.</description>
 <contactref element="C37" pad="+"/>
 <contactref element="TP5" pad="1"/>
 <contactref element="R28" pad="1"/>
-<contactref element="IC2" pad="2"/>
+<contactref element="IC2" pad="3"/>
 <contactref element="R29" pad="1"/>
 <contactref element="T3" pad="11" route="any" routetag="G$1.L4_N"/>
 <contactref element="T3" pad="8"/>
@@ -1849,10 +1694,10 @@ design rules under a new name.</description>
 <polygon width="0.2032" layer="16">
 <vertex x="59.69" y="1.27"/>
 <vertex x="58.42" y="2.54"/>
-<vertex x="58.42" y="10.795"/>
-<vertex x="59.055" y="11.43"/>
-<vertex x="65.0875" y="11.43"/>
-<vertex x="66.3575" y="12.7"/>
+<vertex x="58.42" y="10.4775"/>
+<vertex x="59.3725" y="11.43"/>
+<vertex x="64.77" y="11.43"/>
+<vertex x="66.04" y="12.7"/>
 <vertex x="73.3425" y="12.7"/>
 <vertex x="74.6125" y="11.43"/>
 <vertex x="74.6125" y="8.5725"/>
@@ -1863,10 +1708,10 @@ design rules under a new name.</description>
 <polygon width="0.2032" layer="1">
 <vertex x="59.69" y="1.27"/>
 <vertex x="58.42" y="2.54"/>
-<vertex x="58.42" y="10.795"/>
-<vertex x="59.055" y="11.43"/>
-<vertex x="65.0875" y="11.43"/>
-<vertex x="66.3575" y="12.7"/>
+<vertex x="58.42" y="10.4775"/>
+<vertex x="59.3725" y="11.43"/>
+<vertex x="64.77" y="11.43"/>
+<vertex x="66.04" y="12.7"/>
 <vertex x="76.2" y="12.7"/>
 <vertex x="76.2" y="2.54"/>
 <vertex x="74.93" y="1.27"/>
@@ -1874,20 +1719,9 @@ design rules under a new name.</description>
 <wire x1="70.8025" y1="18.0975" x2="69.215" y2="16.51" width="1.27" layer="1"/>
 <wire x1="76.5175" y1="18.0975" x2="83.185" y2="11.43" width="1.27" layer="1"/>
 <wire x1="70.8025" y1="18.0975" x2="76.5175" y2="18.0975" width="1.27" layer="1"/>
-<via x="75.565" y="3.81" extent="1-16" drill="0.35"/>
-<via x="74.295" y="1.5875" extent="1-16" drill="0.35"/>
-<via x="71.755" y="1.5875" extent="1-16" drill="0.35"/>
-<via x="69.215" y="1.5875" extent="1-16" drill="0.35"/>
-<via x="66.675" y="1.5875" extent="1-16" drill="0.35"/>
-<via x="63.5" y="1.5875" extent="1-16" drill="0.35"/>
-<via x="59.69" y="3.175" extent="1-16" drill="0.35"/>
-<via x="71.12" y="12.3825" extent="1-16" drill="0.35"/>
-<via x="66.04" y="11.43" extent="1-16" drill="0.35"/>
-<via x="66.3575" y="4.445" extent="1-16" drill="0.35"/>
-<via x="69.5325" y="4.7625" extent="1-16" drill="0.35"/>
+<via x="74.295" y="4.7625" extent="1-16" drill="0.35"/>
 <contactref element="C39" pad="2"/>
 <contactref element="C40" pad="1"/>
-<via x="64.135" y="10.795" extent="1-16" drill="0.35"/>
 <contactref element="C26" pad="2"/>
 <contactref element="C25" pad="2"/>
 <contactref element="R21" pad="1"/>
@@ -1910,13 +1744,8 @@ design rules under a new name.</description>
 <wire x1="90.805" y1="44.45" x2="87.3125" y2="44.45" width="0.3048" layer="16"/>
 <wire x1="87.3125" y1="44.45" x2="87.3125" y2="45.4025" width="0.3048" layer="16"/>
 <wire x1="87.3125" y1="45.4025" x2="85.355" y2="45.4025" width="0.3048" layer="16"/>
-<via x="74.295" y="8.41375" extent="1-16" drill="0.35"/>
-<via x="59.69" y="5.08" extent="1-16" drill="0.35"/>
 <contactref element="S3" pad="1"/>
 <wire x1="69.215" y1="16.51" x2="67.635" y2="16.51" width="1.27" layer="16"/>
-<via x="61.595" y="10.795" extent="1-16" drill="0.35"/>
-<via x="60.96" y="1.5875" extent="1-16" drill="0.35"/>
-<via x="73.025" y="12.3825" extent="1-16" drill="0.35"/>
 <via x="84.7725" y="14.605" extent="1-16" drill="0.35"/>
 <via x="84.7725" y="13.335" extent="1-16" drill="0.35"/>
 <via x="86.36" y="13.335" extent="1-16" drill="0.35"/>
@@ -1925,8 +1754,51 @@ design rules under a new name.</description>
 <via x="89.2175" y="13.335" extent="1-16" drill="0.35"/>
 <via x="87.9475" y="13.335" extent="1-16" drill="0.35"/>
 <via x="87.9475" y="14.605" extent="1-16" drill="0.35"/>
+<via x="75.8825" y="3.175" extent="1-16" drill="0.35"/>
+<via x="74.93" y="1.905" extent="1-16" drill="0.35"/>
+<via x="73.66" y="1.5875" extent="1-16" drill="0.35"/>
+<via x="71.755" y="1.5875" extent="1-16" drill="0.35"/>
+<via x="69.85" y="1.5875" extent="1-16" drill="0.35"/>
+<via x="67.6275" y="1.5875" extent="1-16" drill="0.35"/>
+<via x="66.04" y="1.5875" extent="1-16" drill="0.35"/>
+<via x="63.5" y="1.5875" extent="1-16" drill="0.35"/>
+<via x="60.96" y="1.5875" extent="1-16" drill="0.35"/>
+<via x="59.69" y="1.905" extent="1-16" drill="0.35"/>
+<via x="58.7375" y="2.8575" extent="1-16" drill="0.35"/>
+<via x="58.7375" y="4.445" extent="1-16" drill="0.35"/>
+<via x="58.7375" y="6.0325" extent="1-16" drill="0.35"/>
+<via x="58.7375" y="8.89" extent="1-16" drill="0.35"/>
+<via x="60.96" y="11.1125" extent="1-16" drill="0.35"/>
+<via x="63.02375" y="11.1125" extent="1-16" drill="0.35"/>
+<via x="67.6275" y="12.3825" extent="1-16" drill="0.35"/>
+<via x="69.215" y="12.3825" extent="1-16" drill="0.35"/>
+<via x="71.12" y="12.3825" extent="1-16" drill="0.35"/>
+<via x="73.025" y="12.3825" extent="1-16" drill="0.35"/>
+<via x="74.295" y="11.1125" extent="1-16" drill="0.35"/>
+<via x="74.295" y="9.8425" extent="1-16" drill="0.35"/>
+<via x="74.295" y="8.5725" extent="1-16" drill="0.35"/>
+<via x="74.295" y="7.3025" extent="1-16" drill="0.35"/>
+<via x="72.0725" y="4.445" extent="1-16" drill="0.35"/>
+<via x="69.5325" y="3.4925" extent="1-16" drill="0.35"/>
+<via x="63.1825" y="7.62" extent="1-16" drill="0.35"/>
+<via x="60.96" y="6.35" extent="1-16" drill="0.35"/>
+<via x="60.96" y="4.445" extent="1-16" drill="0.35"/>
+<via x="71.755" y="8.255" extent="1-16" drill="0.35"/>
+<via x="69.85" y="8.255" extent="1-16" drill="0.35"/>
+<via x="71.755" y="10.16" extent="1-16" drill="0.35"/>
+<contactref element="R24" pad="1"/>
+<via x="67.945" y="6.0325" extent="1-16" drill="0.35"/>
+<via x="66.675" y="6.35" extent="1-16" drill="0.35"/>
+<via x="66.04" y="12.3825" extent="1-16" drill="0.35"/>
+<via x="65.0875" y="11.43" extent="1-16" drill="0.35"/>
+<via x="65.56375" y="4.7625" extent="1-16" drill="0.35"/>
+<via x="67.6275" y="10.16" extent="1-16" drill="0.35"/>
+<via x="67.6275" y="8.5725" extent="1-16" drill="0.35"/>
+<via x="66.3575" y="7.9375" extent="1-16" drill="0.35"/>
+<via x="65.0875" y="9.525" extent="1-16" drill="0.35"/>
+<via x="69.85" y="6.35" extent="1-16" drill="0.35"/>
 </signal>
-<signal name="V-">
+<signal name="VO-">
 <contactref element="C30" pad="-"/>
 <contactref element="L2" pad="2"/>
 <contactref element="D4" pad="4"/>
@@ -1958,7 +1830,7 @@ design rules under a new name.</description>
 <wire x1="83.555" y1="45.4025" x2="83.5025" y2="45.455" width="0.3048" layer="16"/>
 <contactref element="L4" pad="1"/>
 </signal>
-<signal name="V-FIL">
+<signal name="VO-_FIL">
 <contactref element="C37" pad="-"/>
 <contactref element="L2" pad="1"/>
 <contactref element="TP4" pad="1"/>
@@ -1980,94 +1852,79 @@ design rules under a new name.</description>
 </signal>
 <signal name="V+FB">
 <contactref element="R26" pad="2"/>
-<contactref element="C31" pad="2"/>
-<contactref element="D5" pad="A"/>
-<contactref element="C38" pad="2"/>
-<wire x1="73.3425" y1="3.81" x2="72.7075" y2="3.175" width="0.3048" layer="1"/>
-<wire x1="73.3425" y1="3.81" x2="74.295" y2="3.81" width="0.3048" layer="1"/>
-<wire x1="72.655" y1="3.175" x2="72.7075" y2="3.175" width="0.3048" layer="1"/>
-<via x="74.295" y="3.81" extent="1-16" drill="0.35"/>
 <contactref element="J1" pad="2"/>
-<contactref element="D9" pad="2"/>
-<wire x1="63.28875" y1="3.65125" x2="63.28875" y2="3.38625" width="0.3048" layer="16"/>
-<wire x1="64.135" y1="2.54" x2="66.675" y2="2.54" width="0.3048" layer="16"/>
-<wire x1="63.28875" y1="3.38625" x2="64.135" y2="2.54" width="0.3048" layer="16"/>
-<wire x1="67.4575" y1="3.4925" x2="67.4575" y2="3.3225" width="0.3048" layer="16"/>
-<wire x1="67.4575" y1="3.3225" x2="66.675" y2="2.54" width="0.3048" layer="16"/>
-<wire x1="73.7125" y1="5.7675" x2="73.3425" y2="5.7675" width="0.6096" layer="16"/>
-<wire x1="75.8825" y1="6.35" x2="74.295" y2="6.35" width="0.6096" layer="16"/>
-<wire x1="74.295" y1="6.35" x2="73.7125" y2="5.7675" width="0.6096" layer="16"/>
-<wire x1="73.3425" y1="3.8575" x2="73.39" y2="3.81" width="0.6096" layer="16"/>
-<wire x1="73.3425" y1="5.7675" x2="73.3425" y2="3.8575" width="0.6096" layer="16"/>
-<wire x1="68.58" y1="2.54" x2="67.6275" y2="3.4925" width="0.3048" layer="16"/>
-<wire x1="67.4575" y1="3.4925" x2="67.6275" y2="3.4925" width="0.3048" layer="16"/>
-<wire x1="72.39" y1="2.54" x2="68.58" y2="2.54" width="0.3048" layer="16"/>
-<wire x1="73.39" y1="3.81" x2="73.39" y2="3.54" width="0.3048" layer="16"/>
-<wire x1="73.39" y1="3.54" x2="72.39" y2="2.54" width="0.3048" layer="16"/>
-<wire x1="73.39" y1="3.81" x2="74.295" y2="3.81" width="0.3048" layer="16"/>
+<contactref element="C38" pad="1"/>
+<wire x1="73.0775" y1="5.45" x2="73.025" y2="5.45" width="0.6096" layer="16"/>
+<wire x1="73.3725" y1="3.175" x2="73.3425" y2="3.205" width="0.6096" layer="16"/>
+<wire x1="73.3425" y1="5.185" x2="73.0775" y2="5.45" width="0.6096" layer="16"/>
+<wire x1="73.3425" y1="3.205" x2="73.3425" y2="5.185" width="0.6096" layer="16"/>
+<wire x1="75.565" y1="6.0325" x2="73.9775" y2="6.0325" width="0.6096" layer="16"/>
+<wire x1="73.395" y1="5.45" x2="73.0775" y2="5.45" width="0.6096" layer="16"/>
+<wire x1="73.9775" y1="6.0325" x2="73.395" y2="5.45" width="0.6096" layer="16"/>
 </signal>
 <signal name="N$6">
 <contactref element="R27" pad="2"/>
 <contactref element="R26" pad="1"/>
-<contactref element="C38" pad="1"/>
-<wire x1="71.4375" y1="5.7675" x2="71.49" y2="5.7675" width="0.3048" layer="16"/>
-<wire x1="73.29" y1="7.5675" x2="73.3425" y2="7.5675" width="0.3048" layer="16"/>
-<wire x1="71.49" y1="5.7675" x2="73.29" y2="7.5675" width="0.3048" layer="16"/>
-<wire x1="71.4375" y1="3.8575" x2="71.39" y2="3.81" width="0.3048" layer="16"/>
-<wire x1="71.4375" y1="5.7675" x2="71.4375" y2="3.8575" width="0.3048" layer="16"/>
+<contactref element="C38" pad="2"/>
+<wire x1="70.8025" y1="5.45" x2="70.8025" y2="3.205" width="0.3048" layer="16"/>
+<wire x1="70.8025" y1="3.205" x2="70.7725" y2="3.175" width="0.3048" layer="16"/>
+<wire x1="73.025" y1="7.25" x2="72.81375" y2="7.25" width="0.3048" layer="16"/>
+<wire x1="71.01375" y1="5.45" x2="70.8025" y2="5.45" width="0.3048" layer="16"/>
+<wire x1="72.81375" y1="7.25" x2="71.01375" y2="5.45" width="0.3048" layer="16"/>
 </signal>
 <signal name="N$29">
 <contactref element="R25" pad="1"/>
-<contactref element="IC2" pad="3"/>
+<contactref element="IC2" pad="2"/>
 <contactref element="C32" pad="2"/>
-<wire x1="67.15125" y1="5.45" x2="66.94" y2="5.45" width="0.3048" layer="16"/>
-<wire x1="66.94" y1="5.45" x2="66.19875" y2="6.19125" width="0.3048" layer="16"/>
-<wire x1="66.19875" y1="7.77875" x2="65.7225" y2="8.255" width="0.3048" layer="16"/>
-<wire x1="66.19875" y1="6.19125" x2="66.19875" y2="7.77875" width="0.3048" layer="16"/>
-<wire x1="69.215" y1="6.35" x2="68.2625" y2="6.35" width="0.3048" layer="16"/>
-<wire x1="67.3625" y1="5.45" x2="67.15125" y2="5.45" width="0.3048" layer="16"/>
-<wire x1="68.2625" y1="6.35" x2="67.3625" y2="5.45" width="0.3048" layer="16"/>
-<wire x1="65.7225" y1="8.255" x2="62.5475" y2="8.255" width="0.3048" layer="16"/>
 <contactref element="Q2" pad="2"/>
-<wire x1="61.6475" y1="9.36625" x2="60.48375" y2="9.36625" width="0.3048" layer="16"/>
-<wire x1="60.48375" y1="9.36625" x2="59.69" y2="10.16" width="0.3048" layer="16"/>
 <contactref element="R22" pad="1"/>
-<wire x1="61.5425" y1="7.25" x2="61.43625" y2="7.25" width="0.3048" layer="16"/>
-<wire x1="62.5475" y1="8.255" x2="61.5425" y2="7.25" width="0.3048" layer="16"/>
-<wire x1="61.43625" y1="7.25" x2="61.43625" y2="9.155" width="0.3048" layer="16"/>
-<wire x1="61.43625" y1="9.155" x2="61.6475" y2="9.36625" width="0.3048" layer="16"/>
+<wire x1="62.12375" y1="10.425" x2="61.9125" y2="10.425" width="0.3048" layer="16"/>
+<wire x1="64.135" y1="8.625" x2="63.92375" y2="8.625" width="0.3048" layer="16"/>
+<wire x1="63.92375" y1="8.625" x2="62.12375" y2="10.425" width="0.3048" layer="16"/>
+<wire x1="61.9125" y1="10.425" x2="59.955" y2="10.425" width="0.3048" layer="16"/>
+<wire x1="59.955" y1="10.425" x2="59.69" y2="10.16" width="0.3048" layer="16"/>
+<wire x1="65.56375" y1="6.35" x2="65.56375" y2="7.46125" width="0.3048" layer="16"/>
+<wire x1="64.4" y1="8.625" x2="63.92375" y2="8.625" width="0.3048" layer="16"/>
+<wire x1="65.56375" y1="7.46125" x2="64.4" y2="8.625" width="0.3048" layer="16"/>
+<wire x1="66.995" y1="4.8325" x2="66.995" y2="4.91875" width="0.3048" layer="16"/>
+<wire x1="66.995" y1="4.91875" x2="65.56375" y2="6.35" width="0.3048" layer="16"/>
+<wire x1="66.88625" y1="4.81" x2="66.88625" y2="3.01625" width="0.3048" layer="16"/>
+<wire x1="66.7275" y1="2.8575" x2="66.88625" y2="3.01625" width="0.3048" layer="16"/>
+<wire x1="66.88625" y1="4.81" x2="66.995" y2="4.91875" width="0.3048" layer="16"/>
 </signal>
 <signal name="N$32">
 <contactref element="IC2" pad="1"/>
 <contactref element="C35" pad="2"/>
 <contactref element="C32" pad="1"/>
-<wire x1="63.4475" y1="9.36625" x2="65.14" y2="9.36625" width="0.3048" layer="16"/>
-<wire x1="67.31" y1="11.43" x2="69.215" y2="11.43" width="0.3048" layer="16"/>
-<wire x1="67.31" y1="11.43" x2="65.24625" y2="9.36625" width="0.3048" layer="16"/>
-<wire x1="65.14" y1="9.36625" x2="65.24625" y2="9.36625" width="0.3048" layer="16"/>
 <contactref element="R36" pad="1"/>
-<wire x1="70.8025" y1="11.43" x2="69.215" y2="11.43" width="0.3048" layer="16"/>
-<wire x1="71.4375" y1="11.06" x2="71.1725" y2="11.06" width="0.3048" layer="16"/>
-<wire x1="71.1725" y1="11.06" x2="70.8025" y2="11.43" width="0.3048" layer="16"/>
+<wire x1="68.895" y1="4.8325" x2="68.895" y2="5.0775" width="0.3048" layer="16"/>
+<wire x1="68.895" y1="5.0775" x2="69.05625" y2="5.23875" width="0.3048" layer="16"/>
+<wire x1="68.58" y1="9.26" x2="66.4575" y2="9.26" width="0.3048" layer="16"/>
+<wire x1="66.4575" y1="9.26" x2="66.3575" y2="9.16" width="0.3048" layer="16"/>
+<wire x1="69.05625" y1="5.23875" x2="69.05625" y2="8.73125" width="0.3048" layer="16"/>
+<wire x1="68.58" y1="9.2075" x2="68.58" y2="9.26" width="0.3048" layer="16"/>
+<wire x1="69.05625" y1="8.73125" x2="68.58" y2="9.2075" width="0.3048" layer="16"/>
+<wire x1="68.5275" y1="2.8575" x2="68.58" y2="2.91" width="0.3048" layer="16"/>
+<wire x1="68.58" y1="4.5175" x2="68.895" y2="4.8325" width="0.3048" layer="16"/>
+<wire x1="68.58" y1="2.91" x2="68.58" y2="4.5175" width="0.3048" layer="16"/>
 </signal>
 <signal name="N$33">
 <contactref element="C35" pad="1"/>
 <contactref element="R25" pad="2"/>
-<wire x1="67.15125" y1="7.25" x2="66.9925" y2="7.40875" width="0.3048" layer="16"/>
-<wire x1="66.9925" y1="9.31375" x2="66.94" y2="9.36625" width="0.3048" layer="16"/>
-<wire x1="66.9925" y1="7.40875" x2="66.9925" y2="9.31375" width="0.3048" layer="16"/>
+<wire x1="64.135" y1="10.425" x2="64.1875" y2="10.4775" width="0.3048" layer="16"/>
+<wire x1="64.135" y1="10.425" x2="64.1875" y2="10.4775" width="0.3048" layer="16"/>
+<wire x1="64.1875" y1="10.4775" x2="65.405" y2="10.4775" width="0.3048" layer="16"/>
+<wire x1="66.0875" y1="11.16" x2="66.3575" y2="11.16" width="0.3048" layer="16"/>
+<wire x1="65.405" y1="10.4775" x2="66.0875" y2="11.16" width="0.3048" layer="16"/>
 </signal>
 <signal name="N$34">
 <contactref element="R23" pad="2"/>
-<contactref element="R24" pad="1"/>
-<wire x1="63.34125" y1="7.25" x2="65.24625" y2="7.25" width="0.3048" layer="16"/>
 <contactref element="Q2" pad="1"/>
 <contactref element="R22" pad="2"/>
-<wire x1="63.34125" y1="7.25" x2="63.13" y2="7.25" width="0.3048" layer="16"/>
-<wire x1="63.13" y1="7.25" x2="61.43625" y2="5.55625" width="0.3048" layer="16"/>
-<wire x1="61.43625" y1="5.45" x2="61.43625" y2="5.55625" width="0.3048" layer="16"/>
-<wire x1="61.43625" y1="5.55625" x2="59.69" y2="7.3025" width="0.3048" layer="16"/>
-<wire x1="59.69" y1="7.3025" x2="59.69" y2="7.62" width="0.3048" layer="16"/>
+<wire x1="61.9125" y1="8.625" x2="61.9125" y2="6.9325" width="0.3048" layer="16"/>
+<wire x1="62.23" y1="6.615" x2="61.9125" y2="6.9325" width="0.3048" layer="16"/>
+<wire x1="61.9125" y1="8.625" x2="60.695" y2="8.625" width="0.3048" layer="16"/>
+<wire x1="60.695" y1="8.625" x2="59.69" y2="7.62" width="0.3048" layer="16"/>
 </signal>
 <signal name="N$35">
 <contactref element="D4" pad="2"/>
@@ -2098,7 +1955,7 @@ design rules under a new name.</description>
 </polygon>
 <contactref element="L6" pad="1"/>
 </signal>
-<signal name="V+FIL">
+<signal name="VO+_FIL">
 <contactref element="L1" pad="1"/>
 <contactref element="C36" pad="+"/>
 <contactref element="TP3" pad="1"/>
@@ -2121,38 +1978,36 @@ design rules under a new name.</description>
 </polygon>
 <contactref element="C39" pad="1"/>
 <contactref element="J1" pad="3"/>
-<wire x1="75.8825" y1="5.25" x2="79.375" y2="5.25" width="0.6096" layer="16"/>
-<wire x1="79.375" y1="5.25" x2="79.375" y2="2.54" width="0.6096" layer="16"/>
+<wire x1="75.565" y1="4.9325" x2="79.375" y2="4.9325" width="0.6096" layer="16"/>
+<wire x1="79.375" y1="4.9325" x2="79.375" y2="2.54" width="0.6096" layer="16"/>
 <contactref element="L3" pad="2"/>
 </signal>
 <signal name="N$26">
 <contactref element="F1" pad="2"/>
 <contactref element="T1" pad="1"/>
 <contactref element="S2" pad="2"/>
-<wire x1="-5.3975" y1="11.97" x2="-5.3975" y2="10.6125" width="1.27" layer="16"/>
-<wire x1="-5.255" y1="10.47" x2="-5.3975" y2="10.6125" width="1.27" layer="16"/>
-<wire x1="-4.445" y1="9.525" x2="-5.255" y2="10.335" width="2.032" layer="16"/>
-<wire x1="-5.255" y1="10.47" x2="-5.255" y2="10.335" width="2.032" layer="16"/>
-<wire x1="5.08" y1="8.255" x2="3.81" y2="9.525" width="2.032" layer="16"/>
-<wire x1="3.81" y1="9.525" x2="-4.445" y2="9.525" width="2.032" layer="16"/>
+<wire x1="13.0175" y1="11.97" x2="13.0175" y2="10.6125" width="1.27" layer="16"/>
+<wire x1="13.16" y1="10.47" x2="13.0175" y2="10.6125" width="1.27" layer="16"/>
+<wire x1="14.605" y1="8.89" x2="13.16" y2="10.335" width="2.032" layer="16"/>
+<wire x1="13.16" y1="10.47" x2="13.16" y2="10.335" width="2.032" layer="16"/>
+<wire x1="21.59" y1="8.89" x2="14.605" y2="8.89" width="2.032" layer="16"/>
 </signal>
 <signal name="N$2">
 <contactref element="R12" pad="1"/>
 <contactref element="R10" pad="2"/>
 <contactref element="Q1" pad="GT"/>
-<via x="33.655" y="45.4025" extent="1-16" drill="0.6"/>
-<wire x1="33.655" y1="45.4025" x2="32.7025" y2="44.45" width="0.6096" layer="16"/>
-<wire x1="32.7025" y1="39.84625" x2="32.7025" y2="44.45" width="0.6096" layer="16"/>
-<wire x1="32.385" y1="54.61" x2="32.385" y2="53.975" width="0.6096" layer="1"/>
-<wire x1="33.02" y1="53.34" x2="32.385" y2="53.975" width="0.6096" layer="1"/>
-<wire x1="33.02" y1="53.34" x2="33.02" y2="46.0375" width="0.6096" layer="1"/>
-<wire x1="33.655" y1="45.4025" x2="33.02" y2="46.0375" width="0.6096" layer="1"/>
+<via x="33.3375" y="44.7675" extent="1-16" drill="0.6"/>
+<wire x1="33.3375" y1="44.7675" x2="33.02" y2="44.45" width="0.6096" layer="16"/>
+<wire x1="33.02" y1="39.37" x2="33.02" y2="44.45" width="0.6096" layer="16"/>
+<wire x1="32.385" y1="54.61" x2="32.385" y2="53.49875" width="0.6096" layer="1"/>
+<wire x1="33.3375" y1="52.54625" x2="32.385" y2="53.49875" width="0.6096" layer="1"/>
+<wire x1="33.3375" y1="52.54625" x2="33.3375" y2="44.7675" width="0.6096" layer="1"/>
 <contactref element="D6" pad="1"/>
 <wire x1="38.4175" y1="33.92" x2="38.4175" y2="33.9725" width="0.6096" layer="16"/>
 <wire x1="40.3225" y1="33.92" x2="40.27" y2="33.9725" width="0.6096" layer="16"/>
 <wire x1="40.27" y1="33.9725" x2="38.4175" y2="33.9725" width="0.6096" layer="16"/>
-<wire x1="37.62375" y1="37.30625" x2="35.2425" y2="37.30625" width="0.6096" layer="16"/>
-<wire x1="35.2425" y1="37.30625" x2="32.7025" y2="39.84625" width="0.6096" layer="16"/>
+<wire x1="37.62375" y1="37.30625" x2="35.08375" y2="37.30625" width="0.6096" layer="16"/>
+<wire x1="35.08375" y1="37.30625" x2="33.02" y2="39.37" width="0.6096" layer="16"/>
 <wire x1="38.4175" y1="35.88875" x2="38.565" y2="36.03625" width="0.6096" layer="16"/>
 <wire x1="38.4175" y1="33.92" x2="38.4175" y2="35.88875" width="0.6096" layer="16"/>
 <wire x1="38.565" y1="36.03625" x2="38.565" y2="36.365" width="0.6096" layer="16"/>
@@ -2177,19 +2032,15 @@ design rules under a new name.</description>
 <wire x1="49.2125" y1="17.30375" x2="50.165" y2="16.35125" width="0.3048" layer="1"/>
 <wire x1="50.165" y1="16.35125" x2="50.165" y2="13.0175" width="0.3048" layer="1"/>
 <via x="50.165" y="13.0175" extent="1-16" drill="0.35"/>
-<wire x1="28.575" y1="14.975" x2="28.575" y2="12.85875" width="0.3048" layer="16"/>
-<wire x1="28.575" y1="12.85875" x2="29.765625" y2="11.668125" width="0.3048" layer="16"/>
-<wire x1="29.765625" y1="11.668125" x2="30.00375" y2="11.43" width="0.3048" layer="16"/>
-<wire x1="30.00375" y1="11.43" x2="41.11625" y2="11.43" width="0.3048" layer="16"/>
-<wire x1="48.5775" y1="11.43" x2="50.165" y2="13.0175" width="0.3048" layer="16"/>
-<wire x1="41.11625" y1="11.43" x2="46.6725" y2="11.43" width="0.3048" layer="16"/>
-<wire x1="46.6725" y1="11.43" x2="48.5775" y2="11.43" width="0.3048" layer="16"/>
+<wire x1="50.165" y1="13.0175" x2="48.5775" y2="11.43" width="0.3048" layer="16"/>
 <wire x1="48.39" y1="19.05" x2="48.39" y2="18.12625" width="0.3048" layer="16"/>
 <wire x1="48.39" y1="18.12625" x2="49.2125" y2="17.30375" width="0.3048" layer="16"/>
+<wire x1="30.48" y1="11.43" x2="28.575" y2="13.335" width="0.3048" layer="16"/>
+<wire x1="28.575" y1="13.335" x2="28.575" y2="14.975" width="0.3048" layer="16"/>
+<wire x1="48.5775" y1="11.43" x2="30.48" y2="11.43" width="0.3048" layer="16"/>
 </signal>
 <signal name="PGND">
 <contactref element="D1" pad="4"/>
-<contactref element="C5" pad="-"/>
 <contactref element="Q2" pad="3"/>
 <contactref element="C22" pad="2"/>
 <contactref element="C23" pad="2"/>
@@ -2222,7 +2073,7 @@ design rules under a new name.</description>
 <via x="30.48" y="13.97" extent="1-16" drill="0.35"/>
 <via x="37.465" y="14.9225" extent="1-16" drill="0.35"/>
 <via x="39.0525" y="14.9225" extent="1-16" drill="0.35"/>
-<via x="22.225" y="30.48" extent="1-16" drill="0.35"/>
+<via x="22.225" y="31.75" extent="1-16" drill="0.35"/>
 <via x="30.1625" y="27.94" extent="1-16" drill="0.35"/>
 <via x="28.575" y="27.94" extent="1-16" drill="0.35"/>
 <via x="32.7025" y="25.4" extent="1-16" drill="0.35"/>
@@ -2231,24 +2082,24 @@ design rules under a new name.</description>
 <via x="26.9875" y="25.4" extent="1-16" drill="0.35"/>
 <via x="34.29" y="25.4" extent="1-16" drill="0.35"/>
 <via x="24.13" y="22.5425" extent="1-16" drill="0.35"/>
-<via x="22.225" y="20.0025" extent="1-16" drill="0.35"/>
-<via x="27.305" y="9.525" extent="1-16" drill="0.35"/>
+<via x="22.225" y="21.59" extent="1-16" drill="0.35"/>
+<via x="26.035" y="10.4775" extent="1-16" drill="0.35"/>
 <via x="31.4325" y="10.16" extent="1-16" drill="0.35"/>
 <via x="37.465" y="10.16" extent="1-16" drill="0.35"/>
 <via x="41.275" y="12.7" extent="1-16" drill="0.35"/>
 <via x="48.26" y="12.7" extent="1-16" drill="0.35"/>
-<via x="53.6575" y="13.335" extent="1-16" drill="0.35"/>
+<via x="54.2925" y="14.2875" extent="1-16" drill="0.35"/>
 <via x="49.53" y="6.985" extent="1-16" drill="0.35"/>
-<via x="55.5625" y="15.24" extent="1-16" drill="0.35"/>
+<via x="55.5625" y="15.5575" extent="1-16" drill="0.35"/>
 <via x="50.165" y="18.7325" extent="1-16" drill="0.35"/>
-<via x="48.26" y="27.305" extent="1-16" drill="0.35"/>
+<via x="48.26" y="26.9875" extent="1-16" drill="0.35"/>
 <via x="47.625" y="16.8275" extent="1-16" drill="0.35"/>
 <via x="43.815" y="19.05" extent="1-16" drill="0.35"/>
 <via x="46.99" y="20.32" extent="1-16" drill="0.35"/>
 <via x="32.385" y="13.97" extent="1-16" drill="0.35"/>
 <via x="34.29" y="13.97" extent="1-16" drill="0.35"/>
 <contactref element="C12" pad="2"/>
-<via x="23.495" y="14.9225" extent="1-16" drill="0.35"/>
+<via x="23.495" y="15.24" extent="1-16" drill="0.35"/>
 <via x="43.815" y="16.8275" extent="1-16" drill="0.35"/>
 <contactref element="Q1" pad="V-"/>
 <contactref element="R13" pad="1"/>
@@ -2258,12 +2109,12 @@ design rules under a new name.</description>
 <wire x1="28.2575" y1="46.99" x2="24.765" y2="50.4825" width="2.54" layer="16"/>
 <wire x1="25.37" y1="52.07" x2="24.765" y2="52.07" width="0.6096" layer="16"/>
 <polygon width="0.2032" layer="1" isolate="0.3048" thermals="no">
-<vertex x="24.13" y="33.655"/>
+<vertex x="23.495" y="33.655"/>
 <vertex x="32.385" y="33.655"/>
-<vertex x="29.5275" y="36.5125"/>
-<vertex x="29.5275" y="40.005"/>
+<vertex x="28.8925" y="37.1475"/>
+<vertex x="28.8925" y="40.005"/>
 <vertex x="26.9875" y="40.005"/>
-<vertex x="26.9875" y="36.5125"/>
+<vertex x="26.9875" y="37.1475"/>
 </polygon>
 <via x="37.465" y="12.7" extent="1-16" drill="0.35"/>
 <via x="26.67" y="29.21" extent="1-16" drill="0.35"/>
@@ -2288,23 +2139,23 @@ design rules under a new name.</description>
 <vertex x="32.385" y="30.48"/>
 <vertex x="31.115" y="31.75"/>
 <vertex x="31.115" y="33.02"/>
-<vertex x="30.48" y="33.655"/>
-<vertex x="24.13" y="33.655"/>
-<vertex x="21.9075" y="31.4325"/>
+<vertex x="30.7975" y="33.3375"/>
+<vertex x="23.1775" y="33.3375"/>
+<vertex x="21.9075" y="32.0675"/>
 <vertex x="21.9075" y="13.97"/>
-<vertex x="30.1625" y="5.715"/>
-<vertex x="52.3875" y="5.715"/>
-<vertex x="53.34" y="6.6675"/>
-<vertex x="53.34" y="12.065"/>
-<vertex x="56.8325" y="15.5575"/>
-<vertex x="56.8325" y="17.78"/>
+<vertex x="29.5275" y="6.35"/>
+<vertex x="52.705" y="6.35"/>
+<vertex x="53.34" y="6.985"/>
+<vertex x="53.34" y="12.7"/>
+<vertex x="56.515" y="15.875"/>
+<vertex x="56.515" y="18.0975"/>
 </polygon>
 <polygon width="0.2032" layer="1" isolate="0.3048">
-<vertex x="52.3875" y="5.715"/>
-<vertex x="53.34" y="6.6675"/>
-<vertex x="53.34" y="12.065"/>
-<vertex x="56.8325" y="15.5575"/>
-<vertex x="56.8325" y="17.78"/>
+<vertex x="52.705" y="6.35"/>
+<vertex x="53.34" y="6.985"/>
+<vertex x="53.34" y="12.7"/>
+<vertex x="56.515" y="15.875"/>
+<vertex x="56.515" y="18.0975"/>
 <vertex x="55.88" y="18.7325"/>
 <vertex x="50.8" y="18.7325"/>
 <vertex x="49.53" y="20.0025"/>
@@ -2319,118 +2170,60 @@ design rules under a new name.</description>
 <vertex x="34.925" y="25.7175"/>
 <vertex x="32.385" y="28.2575"/>
 <vertex x="32.385" y="33.655"/>
-<vertex x="24.13" y="33.655"/>
-<vertex x="21.9075" y="31.4325"/>
+<vertex x="23.495" y="33.655"/>
+<vertex x="21.9075" y="32.0675"/>
 <vertex x="21.9075" y="13.97"/>
-<vertex x="30.1625" y="5.715"/>
+<vertex x="29.5275" y="6.35"/>
 </polygon>
-<via x="56.515" y="17.4625" extent="1-16" drill="0.35"/>
-<wire x1="29.21" y1="46.99" x2="28.2575" y2="46.99" width="1.905" layer="16"/>
-<wire x1="28.2575" y1="46.99" x2="27.94" y2="46.99" width="1.905" layer="16"/>
+<via x="56.1975" y="17.145" extent="1-16" drill="0.35"/>
+<wire x1="29.21" y1="46.99" x2="28.8925" y2="46.6725" width="1.905" layer="16"/>
 <polygon width="0.3048" layer="16" thermals="no">
 <vertex x="27.94" y="46.0375"/>
-<vertex x="29.68625" y="46.0375"/>
-<vertex x="30.1625" y="46.51375"/>
-<vertex x="30.1625" y="46.99"/>
-<vertex x="30.48" y="47.3075"/>
+<vertex x="29.36875" y="46.0375"/>
+<vertex x="30.63875" y="47.3075"/>
 <vertex x="31.75" y="47.3075"/>
 <vertex x="31.75" y="49.2125"/>
-<vertex x="30.1625" y="49.2125"/>
-<vertex x="29.21" y="48.26"/>
-<vertex x="27.94" y="48.26"/>
+<vertex x="30.48" y="49.2125"/>
+<vertex x="29.21" y="47.9425"/>
+<vertex x="27.94" y="47.9425"/>
 </polygon>
-<via x="45.72" y="6.985" extent="1-16" drill="0.35"/>
+<via x="44.45" y="6.985" extent="1-16" drill="0.35"/>
 <via x="41.91" y="6.985" extent="1-16" drill="0.35"/>
-<via x="36.83" y="6.985" extent="1-16" drill="0.35"/>
+<via x="39.37" y="6.985" extent="1-16" drill="0.35"/>
 <via x="31.75" y="6.985" extent="1-16" drill="0.35"/>
 <via x="44.1325" y="13.97" extent="1-16" drill="0.35"/>
 <via x="41.275" y="10.16" extent="1-16" drill="0.35"/>
-<via x="22.225" y="27.94" extent="1-16" drill="0.35"/>
+<via x="22.225" y="29.21" extent="1-16" drill="0.35"/>
 <contactref element="FB3" pad="1"/>
 <via x="31.4325" y="12.3825" extent="1-16" drill="0.35"/>
 <wire x1="59.055" y1="21.755" x2="59.055" y2="22.0725" width="1.016" layer="16"/>
 <wire x1="59.055" y1="21.755" x2="59.29625" y2="21.51375" width="1.016" layer="16"/>
 <wire x1="59.29625" y1="21.51375" x2="59.055" y2="21.2725" width="1.016" layer="16"/>
-<wire x1="34.29" y1="36.195" x2="30.48" y2="40.005" width="1.524" layer="1"/>
-<wire x1="30.48" y1="40.005" x2="28" y2="40.005" width="1.524" layer="1"/>
+<wire x1="33.3375" y1="36.195" x2="29.5275" y2="40.005" width="1.524" layer="1"/>
+<wire x1="29.5275" y1="40.005" x2="28" y2="40.005" width="1.524" layer="1"/>
 <wire x1="55.88" y1="32.7025" x2="43.4975" y2="32.7025" width="1.524" layer="1"/>
 <wire x1="43.4975" y1="32.7025" x2="40.005" y2="36.195" width="1.524" layer="1"/>
-<wire x1="40.005" y1="36.195" x2="34.29" y2="36.195" width="1.524" layer="1"/>
-<via x="23.495" y="32.0675" extent="1-16" drill="0.35"/>
+<wire x1="40.005" y1="36.195" x2="33.3375" y2="36.195" width="1.524" layer="1"/>
+<via x="23.8125" y="33.02" extent="1-16" drill="0.35"/>
 <wire x1="59.055" y1="20.585" x2="59.055" y2="21.2725" width="0.8128" layer="16"/>
 <contactref element="C44" pad="-"/>
-<contactref element="R34" pad="2"/>
-<contactref element="C43" pad="-"/>
-<wire x1="28" y1="40.64" x2="27.94" y2="40.7" width="2.54" layer="16"/>
-<wire x1="27.94" y1="40.7" x2="27.94" y2="46.99" width="2.54" layer="16"/>
+<wire x1="28" y1="40.64" x2="28.8925" y2="41.5325" width="2.54" layer="16"/>
+<wire x1="28.8925" y1="46.6725" x2="28.8925" y2="41.5325" width="2.54" layer="16"/>
 <wire x1="28" y1="40.64" x2="28" y2="40.3225" width="1.524" layer="1"/>
 <wire x1="28" y1="40.3225" x2="28" y2="40.005" width="1.524" layer="1"/>
-<contactref element="FB4" pad="2"/>
-<wire x1="2.54" y1="31.87" x2="3.175" y2="32.505" width="2.54" layer="1"/>
-<wire x1="2.54" y1="31.87" x2="0" y2="31.87" width="2.54" layer="1"/>
-<wire x1="5.6625" y1="35.2425" x2="7.3025" y2="35.2425" width="0.6096" layer="16"/>
-<wire x1="7.3025" y1="35.2425" x2="7.62" y2="34.925" width="0.6096" layer="16"/>
-<wire x1="28" y1="40.3225" x2="27.6825" y2="40.3225" width="2.54" layer="1"/>
-<wire x1="27.6825" y1="40.3225" x2="20.6375" y2="40.3225" width="2.54" layer="1"/>
-<wire x1="20.6375" y1="40.3225" x2="19.05" y2="38.735" width="2.54" layer="1"/>
-<wire x1="19.05" y1="38.735" x2="19.05" y2="36.83" width="2.54" layer="1"/>
-<polygon width="0.3048" layer="1" isolate="0.8128">
-<vertex x="2.2225" y="33.02"/>
-<vertex x="2.2225" y="30.7975"/>
-<vertex x="3.81" y="29.21"/>
-<vertex x="3.81" y="15.5575"/>
-<vertex x="14.2875" y="5.08"/>
-<vertex x="17.78" y="5.08"/>
-<vertex x="20.0025" y="7.3025"/>
-<vertex x="20.0025" y="23.1775"/>
-<vertex x="15.24" y="27.94"/>
-<vertex x="15.24" y="30.48"/>
-<vertex x="16.51" y="31.75"/>
-<vertex x="16.51" y="33.02"/>
-</polygon>
-<contactref element="C45" pad="-"/>
-<contactref element="C46" pad="-"/>
-<contactref element="C47" pad="-"/>
-<contactref element="C48" pad="-"/>
-<contactref element="C49" pad="-"/>
-<wire x1="19.05" y1="36.83" x2="19.05" y2="35.56" width="2.54" layer="1"/>
-<wire x1="19.05" y1="35.56" x2="19.05" y2="34.6075" width="2.54" layer="1"/>
-<wire x1="19.05" y1="34.6075" x2="17.78" y2="33.3375" width="2.54" layer="1"/>
-<wire x1="16.9475" y1="32.505" x2="17.78" y2="33.3375" width="2.54" layer="1"/>
-<wire x1="3.175" y1="32.505" x2="3.4925" y2="32.505" width="2.54" layer="1"/>
-<wire x1="3.4925" y1="32.505" x2="7.62" y2="32.505" width="2.54" layer="1"/>
-<wire x1="7.62" y1="32.505" x2="16.9475" y2="32.505" width="2.54" layer="1"/>
-<wire x1="7.62" y1="34.925" x2="7.62" y2="32.505" width="1.524" layer="1"/>
-<wire x1="2.275" y1="52.705" x2="2.2225" y2="52.705" width="0.8128" layer="16"/>
-<wire x1="1.5875" y1="53.34" x2="2.2225" y2="52.705" width="0.8128" layer="16"/>
-<wire x1="-0.27" y1="52.07" x2="-0.27" y2="53.07" width="0.8128" layer="16"/>
-<wire x1="-0.27" y1="53.07" x2="0" y2="53.34" width="0.8128" layer="16"/>
-<via x="0" y="53.34" extent="1-16" drill="0.35"/>
-<via x="0" y="54.61" extent="1-16" drill="0.35"/>
-<wire x1="-0.27" y1="55.88" x2="-0.27" y2="54.88" width="0.8128" layer="16"/>
-<wire x1="-0.27" y1="54.88" x2="0" y2="54.61" width="0.8128" layer="16"/>
-<wire x1="0" y1="54.61" x2="0" y2="53.34" width="0.8128" layer="16"/>
-<wire x1="0" y1="53.34" x2="1.5875" y2="53.34" width="0.8128" layer="16"/>
-<wire x1="3.175" y1="48.26" x2="0" y2="51.435" width="1.524" layer="1"/>
-<wire x1="0" y1="51.435" x2="0" y2="53.34" width="1.524" layer="1"/>
-<wire x1="3.175" y1="32.505" x2="3.175" y2="48.26" width="1.524" layer="1"/>
-<wire x1="0" y1="53.34" x2="0" y2="54.61" width="1.524" layer="1"/>
+<wire x1="28" y1="40.005" x2="28" y2="39.6875" width="1.524" layer="1"/>
+<wire x1="18.145" y1="52.07" x2="18.145" y2="53.07" width="0.8128" layer="16"/>
+<wire x1="18.145" y1="53.07" x2="18.415" y2="53.34" width="0.8128" layer="16"/>
+<via x="18.415" y="53.34" extent="1-16" drill="0.35"/>
+<via x="18.415" y="54.61" extent="1-16" drill="0.35"/>
+<wire x1="18.145" y1="55.88" x2="18.145" y2="54.88" width="0.8128" layer="16"/>
+<wire x1="18.145" y1="54.88" x2="18.415" y2="54.61" width="0.8128" layer="16"/>
+<wire x1="18.415" y1="54.61" x2="18.415" y2="53.34" width="0.8128" layer="16"/>
+<wire x1="18.415" y1="53.34" x2="18.415" y2="54.61" width="1.524" layer="1"/>
 <via x="37.465" y="19.05" extent="1-16" drill="0.35"/>
 <via x="43.815" y="22.225" extent="1-16" drill="0.35"/>
-<via x="25.4" y="11.43" extent="1-16" drill="0.35"/>
+<via x="24.13" y="12.3825" extent="1-16" drill="0.35"/>
 <via x="24.765" y="13.97" extent="1-16" drill="0.35"/>
-<contactref element="C50" pad="2"/>
-<via x="19.05" y="35.56" extent="1-16" drill="0.35"/>
-<via x="19.05" y="36.83" extent="1-16" drill="0.35"/>
-<via x="19.685" y="36.195" extent="1-16" drill="0.35"/>
-<polygon width="0.3048" layer="16" isolate="0.3048" thermals="no">
-<vertex x="17.4625" y="37.1475"/>
-<vertex x="17.4625" y="35.2425"/>
-<vertex x="19.685" y="35.2425"/>
-<vertex x="20.0025" y="35.56"/>
-<vertex x="20.0025" y="36.83"/>
-<vertex x="19.685" y="37.1475"/>
-</polygon>
 <via x="55.88" y="31.4325" extent="1-16" drill="0.35"/>
 <via x="55.88" y="30.1625" extent="1-16" drill="0.35"/>
 <via x="27.6225" y="33.02" extent="1-16" drill="0.35"/>
@@ -2446,9 +2239,9 @@ design rules under a new name.</description>
 <via x="30.7975" y="25.4" extent="1-16" drill="0.35"/>
 <via x="24.4475" y="26.9875" extent="1-16" drill="0.35"/>
 <via x="24.4475" y="25.7175" extent="1-16" drill="0.35"/>
-<via x="22.86" y="17.145" extent="1-16" drill="0.35"/>
-<via x="22.225" y="22.86" extent="1-16" drill="0.35"/>
-<via x="22.225" y="25.4" extent="1-16" drill="0.35"/>
+<via x="22.225" y="16.51" extent="1-16" drill="0.35"/>
+<via x="22.225" y="24.13" extent="1-16" drill="0.35"/>
+<via x="22.225" y="26.67" extent="1-16" drill="0.35"/>
 <via x="28.8925" y="25.4" extent="1-16" drill="0.35"/>
 <via x="32.7025" y="27.305" extent="1-16" drill="0.35"/>
 <via x="39.6875" y="20.0025" extent="1-16" drill="0.35"/>
@@ -2468,13 +2261,28 @@ design rules under a new name.</description>
 <wire x1="55.88" y1="25.2475" x2="59.055" y2="22.0725" width="1.524" layer="16"/>
 <wire x1="59.055" y1="22.0725" x2="59.055" y2="21.2725" width="1.524" layer="16"/>
 <wire x1="55.88" y1="30.1625" x2="55.88" y2="32.7025" width="1.524" layer="16"/>
-</signal>
-<signal name="N$23">
-<contactref element="C31" pad="1"/>
-<contactref element="R24" pad="2"/>
-<wire x1="63.34125" y1="5.45" x2="63.235" y2="5.45" width="0.3048" layer="16"/>
-<wire x1="61.48875" y1="3.70375" x2="61.48875" y2="3.65125" width="0.3048" layer="16"/>
-<wire x1="63.235" y1="5.45" x2="61.48875" y2="3.70375" width="0.3048" layer="16"/>
+<wire x1="26.3525" y1="39.6875" x2="24.13" y2="37.465" width="2.032" layer="1"/>
+<wire x1="26.3525" y1="39.6875" x2="28" y2="39.6875" width="2.032" layer="1"/>
+<wire x1="24.13" y1="37.465" x2="18.535" y2="31.87" width="2.032" layer="1"/>
+<wire x1="18.415" y1="31.87" x2="18.535" y2="31.87" width="2.032" layer="1"/>
+<wire x1="29.21" y1="46.99" x2="27.94" y2="46.99" width="1.524" layer="1"/>
+<wire x1="20.955" y1="50.8" x2="18.415" y2="53.34" width="1.524" layer="1"/>
+<wire x1="27.94" y1="46.99" x2="24.13" y2="50.8" width="1.524" layer="1"/>
+<wire x1="24.13" y1="50.8" x2="20.955" y2="50.8" width="1.524" layer="1"/>
+<via x="48.895" y="30.48" extent="1-16" drill="0.35"/>
+<via x="49.2125" y="21.59" extent="1-16" drill="0.35"/>
+<via x="53.0225" y="13.0175" extent="1-16" drill="0.35"/>
+<via x="46.99" y="6.985" extent="1-16" drill="0.35"/>
+<via x="36.83" y="6.985" extent="1-16" drill="0.35"/>
+<via x="34.29" y="6.985" extent="1-16" drill="0.35"/>
+<via x="29.845" y="6.985" extent="1-16" drill="0.35"/>
+<via x="27.94" y="8.5725" extent="1-16" drill="0.35"/>
+<via x="22.225" y="14.2875" extent="1-16" drill="0.35"/>
+<via x="22.225" y="19.05" extent="1-16" drill="0.35"/>
+<via x="29.5275" y="10.795" extent="1-16" drill="0.35"/>
+<via x="27.6225" y="12.7" extent="1-16" drill="0.35"/>
+<via x="23.8125" y="31.27375" extent="1-16" drill="0.35"/>
+<via x="51.1175" y="17.145" extent="1-16" drill="0.35"/>
 </signal>
 <signal name="N$3">
 <contactref element="C26" pad="1"/>
@@ -2569,13 +2377,15 @@ design rules under a new name.</description>
 <signal name="N$30">
 <contactref element="TP2" pad="1"/>
 <contactref element="F1" pad="1"/>
-<wire x1="5.08" y1="3.175" x2="-0.635" y2="3.175" width="2.032" layer="16"/>
-<wire x1="-1.27" y1="2.54" x2="-0.635" y2="3.175" width="2.032" layer="16"/>
+<wire x1="21.59" y1="3.81" x2="17.78" y2="3.81" width="2.032" layer="16"/>
+<wire x1="16.51" y1="2.54" x2="17.78" y2="3.81" width="2.032" layer="16"/>
 </signal>
 <signal name="N$37">
 <contactref element="D5" pad="K"/>
 <contactref element="R29" pad="2"/>
-<wire x1="70.855" y1="3.175" x2="68.845" y2="3.175" width="0.3048" layer="1"/>
+<wire x1="62.23" y1="2.54" x2="61.2775" y2="2.54" width="0.3048" layer="16"/>
+<wire x1="60.2725" y1="3.545" x2="60.0075" y2="3.545" width="0.3048" layer="16"/>
+<wire x1="61.2775" y1="2.54" x2="60.2725" y2="3.545" width="0.3048" layer="16"/>
 </signal>
 <signal name="N$10">
 <contactref element="R19" pad="2"/>
@@ -2586,12 +2396,12 @@ design rules under a new name.</description>
 <signal name="N$11">
 <contactref element="R1" pad="2"/>
 <contactref element="C3" pad="2"/>
-<wire x1="-2.27" y1="55.88" x2="-4.415" y2="55.88" width="0.8128" layer="16"/>
+<wire x1="16.145" y1="55.88" x2="13.6825" y2="55.88" width="0.8128" layer="16"/>
 </signal>
 <signal name="N$38">
 <contactref element="R2" pad="2"/>
 <contactref element="C4" pad="2"/>
-<wire x1="-2.27" y1="52.07" x2="-4.415" y2="52.07" width="0.8128" layer="16"/>
+<wire x1="16.145" y1="52.07" x2="13.6825" y2="52.07" width="0.8128" layer="16"/>
 </signal>
 <signal name="N$18">
 <contactref element="R6" pad="2"/>
@@ -2688,7 +2498,6 @@ design rules under a new name.</description>
 <contactref element="Q1" pad="GB"/>
 <wire x1="22.225" y1="54.61" x2="22.5425" y2="54.2925" width="0.6096" layer="16"/>
 <wire x1="22.5425" y1="54.2925" x2="22.5425" y2="49.8475" width="0.6096" layer="16"/>
-<wire x1="25.87625" y1="46.51375" x2="22.5425" y2="49.8475" width="0.6096" layer="16"/>
 <contactref element="D7" pad="1"/>
 <wire x1="26.67" y1="33.92" x2="26.6175" y2="33.9725" width="0.6096" layer="16"/>
 <wire x1="24.8175" y1="33.9725" x2="24.765" y2="33.92" width="0.6096" layer="16"/>
@@ -2698,8 +2507,11 @@ design rules under a new name.</description>
 <wire x1="24.765" y1="34.025" x2="24.8175" y2="33.9725" width="0.6096" layer="16"/>
 <wire x1="24.765" y1="35.2425" x2="24.765" y2="34.025" width="0.6096" layer="16"/>
 <wire x1="25.2525" y1="36.03625" x2="25.2525" y2="36.0475" width="0.6096" layer="16"/>
-<wire x1="25.2525" y1="36.0475" x2="25.87625" y2="36.67125" width="0.6096" layer="16"/>
-<wire x1="25.87625" y1="36.67125" x2="25.87625" y2="46.51375" width="0.6096" layer="16"/>
+<wire x1="25.87625" y1="36.67125" x2="25.2525" y2="36.0475" width="0.6096" layer="16"/>
+<wire x1="25.87625" y1="41.43375" x2="25.87625" y2="36.67125" width="0.6096" layer="16"/>
+<wire x1="22.5425" y1="49.8475" x2="26.67" y2="45.72" width="0.6096" layer="16"/>
+<wire x1="26.67" y1="45.72" x2="26.67" y2="42.2275" width="0.6096" layer="16"/>
+<wire x1="26.67" y1="42.2275" x2="25.87625" y2="41.43375" width="0.6096" layer="16"/>
 </signal>
 <signal name="N$20">
 <contactref element="IC1" pad="15"/>
@@ -2724,8 +2536,8 @@ design rules under a new name.</description>
 <signal name="N$25">
 <contactref element="R3" pad="1"/>
 <contactref element="D1" pad="1"/>
-<wire x1="0" y1="46.87" x2="2.66" y2="46.87" width="2.032" layer="16"/>
-<wire x1="2.66" y1="46.87" x2="5.715" y2="43.815" width="2.032" layer="16"/>
+<wire x1="22.86" y1="46.355" x2="18.93" y2="46.355" width="2.032" layer="1"/>
+<wire x1="18.93" y1="46.355" x2="18.415" y2="46.87" width="2.032" layer="1"/>
 </signal>
 <signal name="N$27">
 <contactref element="FB2" pad="2"/>
@@ -2745,46 +2557,46 @@ design rules under a new name.</description>
 <contactref element="T2" pad="1"/>
 <contactref element="T1" pad="3"/>
 <contactref element="V1" pad="1"/>
-<wire x1="-13.335" y1="29.845" x2="-13.335" y2="26.035" width="2.032" layer="16"/>
-<wire x1="-15.27875" y1="24.13" x2="-15.24" y2="24.13" width="2.032" layer="16"/>
-<wire x1="-13.335" y1="26.035" x2="-15.24" y2="24.13" width="2.032" layer="16"/>
-<wire x1="-13.335" y1="29.845" x2="-15.4775" y2="31.9875" width="2.032" layer="16"/>
-<wire x1="-15.4775" y1="31.9875" x2="-15.4775" y2="35.41" width="2.032" layer="16"/>
+<wire x1="5.08" y1="29.845" x2="5.08" y2="26.035" width="2.032" layer="16"/>
+<wire x1="3.13625" y1="24.13" x2="3.175" y2="24.13" width="2.032" layer="16"/>
+<wire x1="5.08" y1="26.035" x2="3.175" y2="24.13" width="2.032" layer="16"/>
+<wire x1="5.08" y1="29.845" x2="2.9375" y2="31.9875" width="2.032" layer="16"/>
+<wire x1="2.9375" y1="31.9875" x2="2.9375" y2="35.41" width="2.032" layer="16"/>
 <contactref element="S1" pad="1"/>
-<wire x1="-11.255" y1="17.47" x2="-11.1125" y2="17.3275" width="1.27" layer="16"/>
-<wire x1="-11.1125" y1="17.3275" x2="-11.1125" y2="15.97" width="1.27" layer="16"/>
-<wire x1="-11.255" y1="17.47" x2="-15.24" y2="21.455" width="2.032" layer="16"/>
-<wire x1="-15.24" y1="24.09125" x2="-15.27875" y2="24.13" width="2.032" layer="16"/>
-<wire x1="-15.24" y1="21.455" x2="-15.24" y2="24.09125" width="2.032" layer="16"/>
+<wire x1="7.16" y1="17.47" x2="7.3025" y2="17.3275" width="1.27" layer="16"/>
+<wire x1="7.3025" y1="17.3275" x2="7.3025" y2="15.97" width="1.27" layer="16"/>
+<wire x1="7.16" y1="17.47" x2="3.175" y2="21.455" width="2.032" layer="16"/>
+<wire x1="3.175" y1="24.09125" x2="3.13625" y2="24.13" width="2.032" layer="16"/>
+<wire x1="3.175" y1="21.455" x2="3.175" y2="24.09125" width="2.032" layer="16"/>
 <contactref element="T2" pad="5"/>
-<wire x1="-15.4775" y1="38.41" x2="-15.4775" y2="35.41" width="2.032" layer="16"/>
+<wire x1="2.9375" y1="38.41" x2="2.9375" y2="35.41" width="2.032" layer="16"/>
 </signal>
 <signal name="N$28">
 <contactref element="C2" pad="2"/>
 <contactref element="T2" pad="4"/>
 <contactref element="T1" pad="2"/>
 <contactref element="V1" pad="2"/>
-<wire x1="-8.255" y1="29.845" x2="-8.255" y2="26.035" width="2.032" layer="16"/>
-<wire x1="-8.255" y1="26.035" x2="-6.35" y2="24.13" width="2.032" layer="16"/>
-<wire x1="-6.35" y1="24.13" x2="-1.27" y2="24.13" width="2.032" layer="16"/>
-<wire x1="-0.27875" y1="24.13" x2="-1.27" y2="24.13" width="2.032" layer="16"/>
-<wire x1="-8.255" y1="31.115" x2="-8.255" y2="29.845" width="2.032" layer="16"/>
+<wire x1="10.16" y1="29.845" x2="10.16" y2="26.035" width="2.032" layer="16"/>
+<wire x1="10.16" y1="26.035" x2="12.065" y2="24.13" width="2.032" layer="16"/>
+<wire x1="12.065" y1="24.13" x2="17.145" y2="24.13" width="2.032" layer="16"/>
+<wire x1="18.13625" y1="24.13" x2="17.145" y2="24.13" width="2.032" layer="16"/>
+<wire x1="10.16" y1="31.115" x2="10.16" y2="29.845" width="2.032" layer="16"/>
 <contactref element="S2" pad="1"/>
-<wire x1="-5.255" y1="17.47" x2="-5.3975" y2="17.3275" width="1.27" layer="16"/>
-<wire x1="-5.3975" y1="17.3275" x2="-5.3975" y2="15.97" width="1.27" layer="16"/>
-<wire x1="-5.255" y1="17.47" x2="-2.5325" y2="17.47" width="2.032" layer="16"/>
-<wire x1="-2.5325" y1="17.47" x2="-0.635" y2="19.3675" width="2.032" layer="16"/>
-<wire x1="-0.635" y1="23.77375" x2="-0.27875" y2="24.13" width="2.032" layer="16"/>
-<wire x1="-0.635" y1="19.3675" x2="-0.635" y2="23.77375" width="2.032" layer="16"/>
+<wire x1="13.16" y1="17.47" x2="13.0175" y2="17.3275" width="1.27" layer="16"/>
+<wire x1="13.0175" y1="17.3275" x2="13.0175" y2="15.97" width="1.27" layer="16"/>
+<wire x1="13.16" y1="17.47" x2="15.8825" y2="17.47" width="2.032" layer="16"/>
+<wire x1="15.8825" y1="17.47" x2="17.78" y2="19.3675" width="2.032" layer="16"/>
+<wire x1="17.78" y1="23.77375" x2="18.13625" y2="24.13" width="2.032" layer="16"/>
+<wire x1="17.78" y1="19.3675" x2="17.78" y2="23.77375" width="2.032" layer="16"/>
 <contactref element="T2" pad="8"/>
-<wire x1="-15.4775" y1="48.41" x2="-15.5575" y2="48.33" width="2.032" layer="16"/>
-<wire x1="-15.5575" y1="48.33" x2="-15.5575" y2="45.49" width="2.032" layer="16"/>
-<wire x1="-15.4775" y1="45.41" x2="-15.5575" y2="45.49" width="2.032" layer="16"/>
-<wire x1="-15.4775" y1="45.41" x2="-15.5575" y2="45.33" width="2.032" layer="16"/>
-<wire x1="-15.5575" y1="45.33" x2="-15.5575" y2="44.7675" width="2.032" layer="16"/>
-<wire x1="-15.5575" y1="44.7675" x2="-10.795" y2="40.005" width="2.032" layer="16"/>
-<wire x1="-10.795" y1="40.005" x2="-10.795" y2="33.655" width="2.032" layer="16"/>
-<wire x1="-10.795" y1="33.655" x2="-8.255" y2="31.115" width="2.032" layer="16"/>
+<wire x1="2.9375" y1="48.41" x2="2.8575" y2="48.33" width="2.032" layer="16"/>
+<wire x1="2.8575" y1="48.33" x2="2.8575" y2="45.49" width="2.032" layer="16"/>
+<wire x1="2.9375" y1="45.41" x2="2.8575" y2="45.49" width="2.032" layer="16"/>
+<wire x1="2.9375" y1="45.41" x2="2.8575" y2="45.33" width="2.032" layer="16"/>
+<wire x1="2.8575" y1="45.33" x2="2.8575" y2="44.7675" width="2.032" layer="16"/>
+<wire x1="2.8575" y1="44.7675" x2="7.62" y2="40.005" width="2.032" layer="16"/>
+<wire x1="7.62" y1="40.005" x2="7.62" y2="33.655" width="2.032" layer="16"/>
+<wire x1="7.62" y1="33.655" x2="10.16" y2="31.115" width="2.032" layer="16"/>
 </signal>
 <signal name="N$31">
 <contactref element="C24" pad="2"/>
@@ -2793,47 +2605,6 @@ design rules under a new name.</description>
 <wire x1="59.055" y1="18.415" x2="59.055" y2="16.51" width="1.016" layer="16"/>
 <wire x1="60.635" y1="16.51" x2="59.055" y2="16.51" width="1.27" layer="16"/>
 <wire x1="59.055" y1="18.785" x2="59.055" y2="18.415" width="0.8128" layer="16"/>
-</signal>
-<signal name="V+">
-<contactref element="C29" pad="+"/>
-<contactref element="L1" pad="2"/>
-<contactref element="D4" pad="1"/>
-<contactref element="C33" pad="1"/>
-<contactref element="C27" pad="1"/>
-<contactref element="J1" pad="1"/>
-<wire x1="75.8825" y1="7.45" x2="75.565" y2="7.45" width="0.6096" layer="16"/>
-<wire x1="75.565" y1="7.45" x2="75.2475" y2="7.7675" width="0.6096" layer="16"/>
-<wire x1="85.685" y1="23.455" x2="85.725" y2="23.455" width="0.6096" layer="16"/>
-<wire x1="75.2475" y1="7.7675" x2="75.2475" y2="17.145" width="0.6096" layer="16"/>
-<wire x1="75.2475" y1="17.145" x2="80.3275" y2="22.225" width="0.6096" layer="16"/>
-<wire x1="80.3275" y1="22.225" x2="84.455" y2="22.225" width="0.6096" layer="16"/>
-<wire x1="84.455" y1="22.225" x2="85.685" y2="23.455" width="0.6096" layer="16"/>
-<polygon width="0.3048" layer="16" isolate="0.3048" thermals="no">
-<vertex x="78.74" y="25.4"/>
-<vertex x="78.105" y="26.035"/>
-<vertex x="78.105" y="30.48"/>
-<vertex x="78.74" y="31.115"/>
-<vertex x="86.36" y="31.115"/>
-<vertex x="87.3125" y="32.0675"/>
-<vertex x="93.0275" y="32.0675"/>
-<vertex x="93.345" y="31.75"/>
-<vertex x="93.345" y="26.9875"/>
-<vertex x="91.7575" y="25.4"/>
-<vertex x="91.7575" y="22.225"/>
-<vertex x="91.1225" y="21.59"/>
-<vertex x="84.455" y="21.59"/>
-<vertex x="83.82" y="22.225"/>
-<vertex x="83.82" y="25.4"/>
-<vertex x="84.455" y="26.035"/>
-<vertex x="87.9475" y="26.035"/>
-<vertex x="89.535" y="27.6225"/>
-<vertex x="89.535" y="28.575"/>
-<vertex x="88.5825" y="28.575"/>
-<vertex x="87.3125" y="27.305"/>
-<vertex x="83.82" y="27.305"/>
-<vertex x="81.915" y="25.4"/>
-</polygon>
-<contactref element="L3" pad="1"/>
 </signal>
 <signal name="N$39">
 <contactref element="R30" pad="2"/>
@@ -2849,97 +2620,6 @@ design rules under a new name.</description>
 <wire x1="28.2575" y1="34.925" x2="27.4525" y2="35.73" width="0.6096" layer="16"/>
 <wire x1="28.2575" y1="34.925" x2="28.2575" y2="34.29" width="0.6096" layer="16"/>
 <wire x1="28.575" y1="33.9725" x2="28.2575" y2="34.29" width="0.6096" layer="16"/>
-</signal>
-<signal name="VH">
-<contactref element="C5" pad="+"/>
-<contactref element="R3" pad="2"/>
-<contactref element="Q3" pad="2"/>
-<contactref element="C45" pad="+"/>
-<contactref element="C46" pad="+"/>
-<contactref element="C47" pad="+"/>
-<contactref element="C48" pad="+"/>
-<contactref element="C49" pad="+"/>
-<wire x1="10.16" y1="48.26" x2="10.16" y2="44.45" width="1.524" layer="16"/>
-<wire x1="10.795" y1="43.815" x2="10.16" y2="44.45" width="1.524" layer="16"/>
-<contactref element="R35" pad="2"/>
-<wire x1="10.795" y1="43.815" x2="10.795" y2="40.905" width="0.6096" layer="16"/>
-<wire x1="19.05" y1="43.815" x2="10.795" y2="43.815" width="2.54" layer="1"/>
-<polygon width="0.3048" layer="16" isolate="0.8128">
-<vertex x="17.78" y="5.08"/>
-<vertex x="14.2875" y="5.08"/>
-<vertex x="3.81" y="15.5575"/>
-<vertex x="3.81" y="26.67"/>
-<vertex x="5.08" y="27.94"/>
-<vertex x="9.525" y="27.94"/>
-<vertex x="12.7" y="31.115"/>
-<vertex x="12.7" y="45.085"/>
-<vertex x="15.875" y="45.085"/>
-<vertex x="15.875" y="31.115"/>
-<vertex x="16.8275" y="30.1625"/>
-<vertex x="18.415" y="30.1625"/>
-<vertex x="20.0025" y="28.575"/>
-<vertex x="20.0025" y="7.3025"/>
-</polygon>
-<via x="13.335" y="44.45" extent="1-16" drill="0.35"/>
-<via x="13.335" y="43.18" extent="1-16" drill="0.35"/>
-<via x="15.24" y="43.18" extent="1-16" drill="0.35"/>
-<via x="15.24" y="44.45" extent="1-16" drill="0.35"/>
-<contactref element="C50" pad="1"/>
-<polygon width="0.3048" layer="16" isolate="0.3048" thermals="no">
-<vertex x="15.875" y="37.465"/>
-<vertex x="15.875" y="34.925"/>
-<vertex x="13.97" y="34.925"/>
-<vertex x="13.97" y="37.465"/>
-</polygon>
-<wire x1="19.05" y1="43.815" x2="14.2875" y2="43.815" width="2.54" layer="16"/>
-<via x="14.2875" y="43.815" extent="1-16" drill="0.35"/>
-</signal>
-<signal name="N$42">
-<contactref element="R32" pad="1"/>
-<contactref element="R33" pad="1"/>
-<contactref element="C43" pad="+"/>
-<contactref element="FB5" pad="1"/>
-<wire x1="8.9425" y1="37.1475" x2="8.9425" y2="37.4125" width="0.6096" layer="16"/>
-<wire x1="8.9425" y1="37.4125" x2="7.62" y2="38.735" width="0.6096" layer="16"/>
-<wire x1="7.9375" y1="40.6925" x2="7.9375" y2="39.0525" width="0.6096" layer="16"/>
-<wire x1="7.9375" y1="39.0525" x2="7.62" y2="38.735" width="0.6096" layer="16"/>
-<wire x1="5.6625" y1="38.735" x2="7.62" y2="38.735" width="0.6096" layer="16"/>
-</signal>
-<signal name="N$43">
-<contactref element="R33" pad="2"/>
-<contactref element="R34" pad="1"/>
-<wire x1="3.8625" y1="38.735" x2="3.81" y2="38.6825" width="0.6096" layer="16"/>
-<wire x1="3.81" y1="35.295" x2="3.8625" y2="35.2425" width="0.6096" layer="16"/>
-<wire x1="3.81" y1="38.6825" x2="3.81" y2="35.295" width="0.6096" layer="16"/>
-</signal>
-<signal name="N$41">
-<contactref element="Q3" pad="1"/>
-<contactref element="FB5" pad="2"/>
-<wire x1="7.9375" y1="47.9425" x2="7.62" y2="48.26" width="0.6096" layer="16"/>
-<wire x1="7.9375" y1="47.9425" x2="7.9375" y2="42.4925" width="0.6096" layer="16"/>
-<contactref element="D8" pad="2"/>
-<wire x1="7.62" y1="48.26" x2="7.62" y2="49.8475" width="0.6096" layer="16"/>
-<wire x1="8.76" y1="51.1175" x2="8.76" y2="50.9875" width="0.6096" layer="16"/>
-<wire x1="8.76" y1="50.9875" x2="7.62" y2="49.8475" width="0.6096" layer="16"/>
-</signal>
-<signal name="N$44">
-<contactref element="R32" pad="2"/>
-<contactref element="R35" pad="1"/>
-<wire x1="10.795" y1="39.105" x2="10.795" y2="37.2" width="0.6096" layer="16"/>
-<wire x1="10.7425" y1="37.1475" x2="10.795" y2="37.2" width="0.6096" layer="16"/>
-</signal>
-<signal name="N$40">
-<contactref element="HT1" pad="HT1"/>
-<contactref element="FB4" pad="1"/>
-<wire x1="5.08" y1="55.1725" x2="5.16" y2="55.2525" width="0.8128" layer="16"/>
-<wire x1="5.08" y1="53.6575" x2="4.1275" y2="52.705" width="0.8128" layer="16"/>
-<wire x1="4.075" y1="52.705" x2="4.1275" y2="52.705" width="0.8128" layer="16"/>
-<wire x1="5.08" y1="53.6575" x2="5.08" y2="55.1725" width="0.8128" layer="16"/>
-<contactref element="HT1" pad="HT2"/>
-<contactref element="HT1" pad="HT3"/>
-<wire x1="5.16" y1="55.2525" x2="10.16" y2="55.2525" width="2.032" layer="16"/>
-<wire x1="10.16" y1="55.2525" x2="10.16" y2="54.7525" width="2.032" layer="16"/>
-<wire x1="10.16" y1="55.2525" x2="15.16" y2="55.2525" width="2.032" layer="16"/>
 </signal>
 <signal name="N$45">
 <contactref element="T3" pad="9" route="any" routetag="G$1.L3_N"/>
@@ -2973,21 +2653,71 @@ design rules under a new name.</description>
 <signal name="N$13">
 <contactref element="R23" pad="1"/>
 <contactref element="D9" pad="1"/>
-<wire x1="65.24625" y1="5.45" x2="65.405" y2="5.29125" width="0.3048" layer="16"/>
-<wire x1="65.405" y1="3.81" x2="65.405" y2="3.64" width="0.3048" layer="16"/>
-<wire x1="65.405" y1="3.64" x2="65.2575" y2="3.4925" width="0.3048" layer="16"/>
-<wire x1="65.405" y1="5.29125" x2="65.405" y2="3.81" width="0.3048" layer="16"/>
+<wire x1="62.23" y1="4.815" x2="62.44125" y2="4.815" width="0.3048" layer="16"/>
+<wire x1="64.44125" y1="6.815" x2="64.4525" y2="6.815" width="0.3048" layer="16"/>
+<wire x1="62.44125" y1="4.815" x2="64.44125" y2="6.815" width="0.3048" layer="16"/>
 </signal>
 <signal name="N$47">
 <contactref element="R27" pad="1"/>
 <contactref element="R28" pad="2"/>
 <contactref element="R36" pad="2"/>
-<wire x1="71.4375" y1="9.26" x2="71.46375" y2="9.23375" width="0.3048" layer="16"/>
-<wire x1="71.46375" y1="9.23375" x2="71.49" y2="9.2075" width="0.3048" layer="16"/>
-<wire x1="73.29" y1="9.2075" x2="73.3425" y2="9.26" width="0.3048" layer="16"/>
-<wire x1="71.49" y1="9.2075" x2="73.29" y2="9.2075" width="0.3048" layer="16"/>
-<wire x1="71.4375" y1="7.5675" x2="71.4375" y2="9.2075" width="0.3048" layer="16"/>
-<wire x1="71.4375" y1="9.2075" x2="71.46375" y2="9.23375" width="0.3048" layer="16"/>
+<contactref element="R24" pad="2"/>
+<wire x1="70.8025" y1="7.25" x2="70.8025" y2="9.26" width="0.3048" layer="16"/>
+<wire x1="70.8025" y1="9.26" x2="73.025" y2="9.26" width="0.3048" layer="16"/>
+<wire x1="70.8025" y1="9.26" x2="69.2675" y2="10.795" width="0.3048" layer="16"/>
+<wire x1="68.845" y1="10.795" x2="68.58" y2="11.06" width="0.3048" layer="16"/>
+<wire x1="69.2675" y1="10.795" x2="68.845" y2="10.795" width="0.3048" layer="16"/>
+</signal>
+<signal name="VO+">
+<contactref element="C29" pad="+"/>
+<contactref element="L1" pad="2"/>
+<contactref element="D4" pad="1"/>
+<contactref element="C33" pad="1"/>
+<contactref element="C27" pad="1"/>
+<contactref element="J1" pad="1"/>
+<contactref element="L3" pad="1"/>
+<wire x1="75.565" y1="7.1325" x2="75.2475" y2="7.1325" width="0.6096" layer="16"/>
+<wire x1="85.685" y1="23.455" x2="85.725" y2="23.455" width="0.6096" layer="16"/>
+<wire x1="75.2475" y1="7.1325" x2="75.2475" y2="8.255" width="0.6096" layer="16"/>
+<wire x1="75.2475" y1="8.255" x2="75.2475" y2="8.5725" width="0.6096" layer="16"/>
+<wire x1="75.2475" y1="8.5725" x2="75.2475" y2="17.145" width="0.6096" layer="16"/>
+<wire x1="75.2475" y1="17.145" x2="80.3275" y2="22.225" width="0.6096" layer="16"/>
+<wire x1="80.3275" y1="22.225" x2="84.455" y2="22.225" width="0.6096" layer="16"/>
+<wire x1="84.455" y1="22.225" x2="85.685" y2="23.455" width="0.6096" layer="16"/>
+<contactref element="D5" pad="A"/>
+<contactref element="D9" pad="2"/>
+<wire x1="64.4525" y1="2.8575" x2="64.77" y2="2.54" width="0.6096" layer="16"/>
+<wire x1="64.4525" y1="4.615" x2="64.4525" y2="2.8575" width="0.6096" layer="16"/>
+<polygon width="0.3048" layer="16" isolate="0.3048" thermals="no">
+<vertex x="78.74" y="25.4"/>
+<vertex x="78.105" y="26.035"/>
+<vertex x="78.105" y="30.48"/>
+<vertex x="78.74" y="31.115"/>
+<vertex x="86.36" y="31.115"/>
+<vertex x="87.3125" y="32.0675"/>
+<vertex x="93.0275" y="32.0675"/>
+<vertex x="93.345" y="31.75"/>
+<vertex x="93.345" y="26.9875"/>
+<vertex x="91.7575" y="25.4"/>
+<vertex x="91.7575" y="22.225"/>
+<vertex x="91.1225" y="21.59"/>
+<vertex x="84.455" y="21.59"/>
+<vertex x="83.82" y="22.225"/>
+<vertex x="83.82" y="25.4"/>
+<vertex x="84.455" y="26.035"/>
+<vertex x="87.9475" y="26.035"/>
+<vertex x="89.535" y="27.6225"/>
+<vertex x="89.535" y="28.575"/>
+<vertex x="88.5825" y="28.575"/>
+<vertex x="87.3125" y="27.305"/>
+<vertex x="83.82" y="27.305"/>
+<vertex x="81.915" y="25.4"/>
+</polygon>
+<wire x1="64.77" y1="2.54" x2="73.66" y2="2.54" width="0.6096" layer="1"/>
+<wire x1="73.66" y1="2.54" x2="75.8825" y2="4.7625" width="0.6096" layer="1"/>
+<wire x1="75.8825" y1="4.7625" x2="75.8825" y2="8.255" width="0.6096" layer="1"/>
+<via x="75.8825" y="8.255" extent="1-16" drill="0.6"/>
+<wire x1="75.8825" y1="8.255" x2="75.2475" y2="8.255" width="0.6096" layer="16"/>
 </signal>
 </signals>
 <mfgpreviewcolors>
